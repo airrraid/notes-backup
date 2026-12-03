@@ -61,3 +61,15 @@ http://cdn.adultiptv.net/brunette.m3u8
 http://cdn.adultiptv.net/blonde.m3u8
 #EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="AdultIPTV",Asian
 http://cdn.adultiptv.net/asian.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="AdultIPTV",Teen
+https://live.adultiptv.net/teen.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="AdultIPTV",POV
+https://live.adultiptv.net/pov.m3u8
+#EXTINF:-1 tvg-logo="https://files.adultiptv.net/adultiptvnet.jpg" group-title="AdultIPTV",Woman
+https://live.redtraffic.net/woman.m3u8
+#EXTINF:-1 group-title="AdultIPTV",Miami TV Latino
+https://6478139b04f94cf6a3e52c06b84c8d48.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-latino/playlist.m3u8
+#EXTINF:-1 group-title="AdultIPTV",Miami TV Jenny Live
+https://bdc8100df748400cabc7e133824c8ceb.mediatailor.us-east-2.amazonaws.com/v1/master/c3d3fd1c31fa281b88eab2cd253e2ca576b6628b/fast-jennylive/playlist.m3u8
+#EXTINF:-1 group-title="AdultIPTV",Miami TV
+https://59ec5453559f0.streamlock.net/LIVE1/smil:88964/playlist.m3u8
