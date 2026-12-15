@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 04:48 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 05:34 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1103,6 +1103,7 @@ proxy-groups:
       - "手动选择"
       - "智能选择"
       - "台湾固定"
+      - "AI美国"
       - "德国DE"
       - "法国FR"
       - "荷兰NL"
@@ -1298,6 +1299,62 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 3600
     lazy: true
+  - name: "AI美国"
+    type: url-test
+    proxies:
+      - "美国US-162"
+      - "美国US-22"
+      - "美国US-21"
+      - "美国US-10"
+      - "美国US-19"
+      - "美国US-09"
+      - "美国US-23"
+      - "美国US-12"
+      - "美国US-11"
+      - "美国US-166"
+      - "美国US-18"
+      - "美国US-07"
+      - "美国US-156"
+      - "美国US-152"
+      - "美国US-27"
+      - "美国US-165"
+      - "美国US-124"
+      - "美国US-167"
+      - "美国US-14"
+      - "美国US-28"
+      - "美国US-30"
+      - "美国US-16"
+      - "美国US-171"
+      - "美国US-05"
+      - "美国US-03"
+      - "美国US-08"
+      - "美国US-160"
+      - "美国US-235"
+      - "美国US-139"
+      - "美国US-126"
+      - "美国US-109"
+      - "美国US-161"
+      - "美国US-113"
+      - "美国US-121"
+      - "美国US-123"
+      - "美国US-110"
+      - "美国US-117"
+      - "美国US-116"
+      - "美国US-142"
+      - "美国US-146"
+      - "美国US-108"
+      - "美国US-164"
+      - "美国US-115"
+      - "美国US-141"
+      - "美国US-155"
+      - "美国US-125"
+      - "美国US-184"
+      - "美国US-143"
+      - "美国US-127"
+    url: http://www.gstatic.com/generate_204
+    interval: 3600
+    lazy: true
+    tolerance: 100
   - name: "智能选择"
     type: url-test
     proxies:
@@ -1647,5 +1704,16 @@ rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
   - DOMAIN-SUFFIX,1tv41.icu,DIRECT
   - DOMAIN-SUFFIX,webtoons.com,台湾固定
+  - DOMAIN-SUFFIX,youtube.com,台湾固定
+  - DOMAIN-SUFFIX,googlevideo.com,台湾固定
+  - DOMAIN-SUFFIX,ytimg.com,台湾固定
+  - DOMAIN,gemini.google.com,台湾固定
+  - DOMAIN-SUFFIX,chatgpt.com,AI美国
+  - DOMAIN-SUFFIX,openai.com,AI美国
+  - DOMAIN-SUFFIX,grok.com,AI美国
+  - DOMAIN-SUFFIX,x.ai,AI美国
+  - DOMAIN-SUFFIX,claude.ai,AI美国
+  - DOMAIN-SUFFIX,anthropic.com,AI美国
+  - DOMAIN-SUFFIX,perplexity.ai,AI美国
   - GEOIP,CN,DIRECT,no-resolve
   - MATCH,确认组别
