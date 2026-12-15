@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 06:04 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 06:36 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -973,7 +973,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "台湾TW001固定"
+  - name: "台湾TW001"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 1443
     server: twmoon1-cdn-route.couldflare-cdn.com
@@ -982,7 +982,7 @@ proxies:
     type: http
     udp: true
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW002固定"
+  - name: "台湾TW002"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 1443
     server: twmoon1-cdn-route.couldflare-cdn.com
@@ -990,14 +990,14 @@ proxies:
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW003固定"
+  - name: "台湾TW003"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 443
     server: tw4-cdn-route.couldflare-cdn.com
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW004固定"
+  - name: "台湾TW004"
     client-fingerprint: chrome
     password: "0324fbc29561"
     port: 443
@@ -1007,7 +1007,7 @@ proxies:
     sni: px.ads.linkedin.com
     tls: true
     type: anytls
-  - name: "台湾TW005固定"
+  - name: "台湾TW005"
     password: "0324fbc29561"
     port: 443
     server: a54ge.df6h451rh.xin
@@ -1016,14 +1016,14 @@ proxies:
     type: anytls
     udp: true
     username: "0324fbc29561"
-  - name: "台湾TW006固定"
+  - name: "台湾TW006"
     password: "0324fbc29561"
     port: 443
     server: a54ge.df6h451rh.xin
     skip-cert-verify: true
     type: anytls
     udp: true
-  - name: "台湾TW007固定"
+  - name: "台湾TW007"
     client-fingerprint: chrome
     password: "2902c46c8493"
     port: 443
@@ -1032,7 +1032,7 @@ proxies:
     sni: px.ads.linkedin.com
     type: anytls
     udp: true
-  - name: "台湾TW008固定"
+  - name: "台湾TW008"
     password: "0324fbc29561"
     port: 443
     server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1041,7 +1041,7 @@ proxies:
     type: anytls
     udp: true
     username: "0324fbc29561"
-  - name: "台湾TW009固定"
+  - name: "台湾TW009"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
@@ -1052,14 +1052,14 @@ proxies:
     header-type: none
     skip-cert-verify: true
     sni: docs.microsoft.com
-  - name: "台湾TW010固定"
+  - name: "台湾TW010"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
     password: "2902c46c8493"
     tls: true
     skip-cert-verify: true
-  - name: "台湾TW014固定"
+  - name: "台湾TW014"
     password: "2902c46c8493"
     port: 443
     server: rtifgjdr.df6h451rh.xin
@@ -1067,7 +1067,7 @@ proxies:
     sni: docs.microsoft.com
     type: anytls
     udp: true
-  - name: "台湾TW015固定"
+  - name: "台湾TW015"
     client-fingerprint: chrome
     password: "0324fbc29561"
     port: 443
@@ -1077,7 +1077,7 @@ proxies:
     sni: px.ads.linkedin.com
     tls: true
     type: anytls
-  - name: "台湾TW016固定"
+  - name: "台湾TW016"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 443
     server: tw4-cdn-route.couldflare-cdn.com
@@ -1085,7 +1085,7 @@ proxies:
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW017固定"
+  - name: "台湾TW017"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -1102,7 +1102,7 @@ proxy-groups:
     proxies:
       - "手动选择"
       - "智能选择"
-      - "台湾固定"
+      - "台湾"
       - "AI美国"
       - "德国DE"
       - "法国FR"
@@ -1265,37 +1265,37 @@ proxy-groups:
       - "美国US-143 纯净"
       - "荷兰NL-84 危险"
       - "美国US-127 中性"
-      - "台湾TW001固定"
-      - "台湾TW002固定"
-      - "台湾TW003固定"
-      - "台湾TW004固定"
-      - "台湾TW005固定"
-      - "台湾TW006固定"
-      - "台湾TW007固定"
-      - "台湾TW008固定"
-      - "台湾TW009固定"
-      - "台湾TW010固定"
-      - "台湾TW014固定"
-      - "台湾TW015固定"
-      - "台湾TW016固定"
-      - "台湾TW017固定"
-  - name: "台湾固定"
+      - "台湾TW001"
+      - "台湾TW002"
+      - "台湾TW003"
+      - "台湾TW004"
+      - "台湾TW005"
+      - "台湾TW006"
+      - "台湾TW007"
+      - "台湾TW008"
+      - "台湾TW009"
+      - "台湾TW010"
+      - "台湾TW014"
+      - "台湾TW015"
+      - "台湾TW016"
+      - "台湾TW017"
+  - name: "台湾"
     type: url-test
     proxies:
-      - "台湾TW001固定"
-      - "台湾TW002固定"
-      - "台湾TW003固定"
-      - "台湾TW004固定"
-      - "台湾TW005固定"
-      - "台湾TW006固定"
-      - "台湾TW007固定"
-      - "台湾TW008固定"
-      - "台湾TW009固定"
-      - "台湾TW010固定"
-      - "台湾TW014固定"
-      - "台湾TW015固定"
-      - "台湾TW016固定"
-      - "台湾TW017固定"
+      - "台湾TW001"
+      - "台湾TW002"
+      - "台湾TW003"
+      - "台湾TW004"
+      - "台湾TW005"
+      - "台湾TW006"
+      - "台湾TW007"
+      - "台湾TW008"
+      - "台湾TW009"
+      - "台湾TW010"
+      - "台湾TW014"
+      - "台湾TW015"
+      - "台湾TW016"
+      - "台湾TW017"
     url: http://www.gstatic.com/generate_204
     interval: 3600
     lazy: true
@@ -1684,7 +1684,7 @@ proxy-groups:
 rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
   - DOMAIN-SUFFIX,1tv41.icu,DIRECT
-  - DOMAIN-SUFFIX,webtoons.com,台湾固定
+  - DOMAIN-SUFFIX,webtoons.com,台湾
   - DOMAIN-SUFFIX,chatgpt.com,AI美国
   - DOMAIN-SUFFIX,openai.com,AI美国
   - DOMAIN-SUFFIX,grok.com,AI美国
