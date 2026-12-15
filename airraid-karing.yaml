@@ -8360,6 +8360,7 @@ proxy-groups:
   - 🇰🇷韩国KR008 测速未知中性 TG@jcnode
   - 🇰🇷韩国KR010 测速未知中性 TG@jcnode
 rules:
+- DOMAIN-SUFFIX,webtoons.com,🇹🇼 台湾自动
 - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,☁️ 代理选择
 - DOMAIN-SUFFIX,services.googleapis.cn,☁️ 代理选择
 - IP-CIDR,120.232.181.162/32,☁️ 代理选择,no-resolve
