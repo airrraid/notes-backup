@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-15 05:48 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 04:00 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -21,23 +21,51 @@ dns:
     - 1.1.1.1
 
 proxies:
-  - name: "德国DE-51"
+  - name: "德国DE-76"
     type: http
-    server: "35.156.180.209"
+    server: "88.198.122.50"
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-40"
+    type: http
+    server: "144.91.80.51"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "瑞士CH-06"
+  - name: "德国DE-103"
     type: http
-    server: "212.243.240.120"
+    server: "198.40.90.50"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-72"
+  - name: "法国FR-35"
     type: http
-    server: "136.243.255.55"
+    server: "51.75.21.24"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-67"
+    type: http
+    server: "194.58.46.50"
+    port: 3128
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-43"
+    type: http
+    server: "164.132.229.148"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "意大利IT-15"
+    type: http
+    server: "45.155.68.139"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -49,100 +77,23 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-104"
+  - name: "罗马尼亚RO-30"
     type: http
-    server: "91.107.160.121"
-    port: 2053
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-67"
-    type: http
-    server: "194.58.46.50"
-    port: 3128
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-49"
-    type: http
-    server: "141.94.16.4"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-188"
-    type: http
-    server: "91.107.185.62"
-    port: 2053
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-35"
-    type: http
-    server: "51.75.21.24"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-70"
-    type: http
-    server: "91.107.170.125"
-    port: 2053
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "爱尔兰IE-01"
-    type: http
-    server: "34.248.251.170"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-109"
-    type: http
-    server: "185.44.107.166"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "斯洛文尼亚SI-01"
-    type: http
-    server: "193.77.81.97"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-07"
-    type: http
-    server: "158.173.154.4"
+    server: "193.176.84.8"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-75"
+  - name: "罗马尼亚RO-33"
     type: http
-    server: "134.1.7.9"
-    port: 443
+    server: "193.176.84.12"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-64"
+  - name: "美国US-162"
     type: http
-    server: "141.148.230.225"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-45"
-    type: http
-    server: "79.137.85.144"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-155"
-    type: http
-    server: "43.153.104.3"
+    server: "20.94.247.224"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -154,24 +105,129 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "西班牙ES-10"
+  - name: "德国DE-51"
     type: http
-    server: "88.12.29.14"
+    server: "35.156.180.209"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-183"
+  - name: "波兰PL-11"
     type: http
-    server: "38.28.193.1"
+    server: "217.96.36.36"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "匈牙利HU-05"
+  - name: "罗马尼亚RO-38"
     type: http
-    server: "193.226.205.54"
+    server: "193.176.84.10"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-42"
+    type: http
+    server: "51.38.179.176"
     port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-55"
+    type: http
+    server: "77.238.226.173"
+    port: 5995
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-04"
+    type: http
+    server: "158.173.154.1"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-22"
+    type: http
+    server: "138.199.35.214"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-70"
+    type: http
+    server: "51.159.225.197"
+    port: 19362
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-21"
+    type: http
+    server: "138.199.35.201"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-07"
+    type: http
+    server: "158.173.154.4"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-10"
+    type: http
+    server: "138.199.35.196"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-19"
+    type: http
+    server: "138.199.35.197"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-05"
+    type: http
+    server: "158.173.154.2"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-09"
+    type: http
+    server: "138.199.35.200"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-23"
+    type: http
+    server: "138.199.35.208"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "意大利IT-16"
+    type: http
+    server: "194.243.172.243"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-01"
+    type: http
+    server: "158.173.154.5"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "罗马尼亚RO-16"
+    type: http
+    server: "193.176.84.37"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
@@ -182,38 +238,38 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-30"
+  - name: "美国US-12"
     type: http
-    server: "193.176.84.8"
+    server: "138.199.35.219"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-11"
+  - name: "荷兰NL-100"
     type: http
-    server: "84.17.47.146"
+    server: "191.101.189.40"
+    port: 8080
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-11"
+    type: http
+    server: "138.199.35.205"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-68"
+  - name: "美国US-166"
     type: http
-    server: "136.243.40.184"
+    server: "54.190.171.30"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "拉脱维亚LV-02"
+  - name: "荷兰NL-05"
     type: http
-    server: "185.219.159.15"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-66"
-    type: http
-    server: "194.15.211.132"
-    port: 10000
+    server: "84.17.47.147"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
@@ -231,178 +287,10 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-27"
-    type: http
-    server: "138.199.35.213"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-59"
-    type: http
-    server: "152.70.50.62"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
   - name: "美国US-156"
     type: http
     server: "147.224.43.246"
     port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-13"
-    type: http
-    server: "138.199.35.211"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "意大利IT-16"
-    type: http
-    server: "194.243.172.243"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-01"
-    type: http
-    server: "51.159.225.196"
-    port: 23856
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-06"
-    type: http
-    server: "138.199.35.202"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-17"
-    type: http
-    server: "138.199.35.204"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-10"
-    type: http
-    server: "138.199.35.196"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-10"
-    type: http
-    server: "158.173.154.3"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-02"
-    type: http
-    server: "193.233.75.115"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-08"
-    type: http
-    server: "138.199.35.198"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-10"
-    type: http
-    server: "84.17.47.124"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-34"
-    type: http
-    server: "193.176.84.6"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-76"
-    type: http
-    server: "88.198.122.50"
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-19"
-    type: http
-    server: "138.199.35.197"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-154"
-    type: http
-    server: "35.89.254.112"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-01"
-    type: http
-    server: "158.173.154.5"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-50"
-    type: http
-    server: "141.94.16.250"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-01"
-    type: http
-    server: "87.98.174.157"
-    port: 6103
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-21"
-    type: http
-    server: "138.199.35.201"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-171"
-    type: http
-    server: "47.149.9.211"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-26"
-    type: http
-    server: "51.15.185.53"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-05"
-    type: http
-    server: "84.17.47.147"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-04"
-    type: http
-    server: "158.173.154.1"
-    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
@@ -420,94 +308,24 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-30"
+  - name: "法国FR-49"
     type: http
-    server: "138.199.35.203"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-162"
-    type: http
-    server: "20.94.247.224"
+    server: "141.94.16.4"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-22"
+  - name: "德国DE-10"
     type: http
-    server: "138.199.35.214"
+    server: "158.173.154.3"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-23"
+  - name: "美国US-27"
     type: http
-    server: "138.199.35.208"
+    server: "138.199.35.213"
     port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-11"
-    type: http
-    server: "138.199.35.205"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-15"
-    type: http
-    server: "138.199.35.207"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-167"
-    type: http
-    server: "40.125.44.162"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-70"
-    type: http
-    server: "51.159.225.197"
-    port: 19362
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-55"
-    type: http
-    server: "77.238.226.173"
-    port: 5995
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-02"
-    type: http
-    server: "84.17.47.126"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-160"
-    type: http
-    server: "129.153.93.183"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-12"
-    type: http
-    server: "138.199.35.219"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-124"
-    type: http
-    server: "20.7.147.69"
-    port: 443
     tls: true
     skip-cert-verify: true
     udp: false
@@ -518,6 +336,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
+  - name: "美国US-124"
+    type: http
+    server: "20.7.147.69"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-167"
+    type: http
+    server: "40.125.44.162"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
   - name: "美国US-14"
     type: http
     server: "138.199.35.210"
@@ -525,478 +357,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-110"
+  - name: "法国FR-26"
     type: http
-    server: "5.22.212.106"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-24"
-    type: http
-    server: "138.199.35.212"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-153"
-    type: http
-    server: "129.146.187.26"
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-04"
-    type: http
-    server: "138.199.35.206"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-03"
-    type: http
-    server: "138.199.35.218"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-03"
-    type: http
-    server: "84.17.47.148"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-26"
-    type: http
-    server: "138.199.35.195"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-11"
-    type: http
-    server: "217.96.36.36"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-67"
-    type: http
-    server: "199.247.19.192"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-16"
-    type: http
-    server: "138.199.35.217"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-07"
-    type: http
-    server: "84.17.47.150"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "芬兰FI-11"
-    type: http
-    server: "204.168.146.56"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "立陶宛LT-13"
-    type: http
-    server: "185.209.138.16"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-27"
-    type: http
-    server: "199.247.9.224"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "意大利IT-15"
-    type: http
-    server: "45.155.68.139"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-18"
-    type: http
-    server: "51.158.243.91"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-29"
-    type: http
-    server: "193.176.84.4"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-42"
-    type: http
-    server: "51.38.179.176"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-53"
-    type: http
-    server: "208.115.248.187"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-73"
-    type: http
-    server: "45.91.210.78"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-107"
-    type: http
-    server: "54.157.89.139"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-04"
-    type: http
-    server: "84.17.47.123"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-08"
-    type: http
-    server: "77.221.136.60"
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "捷克CZ-03"
-    type: http
-    server: "80.211.213.46"
-    port: 3129
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-109"
-    type: http
-    server: "132.145.147.233"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "加拿大CA-17"
-    type: http
-    server: "208.66.248.70"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-184"
-    type: http
-    server: "104.36.250.48"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-05"
-    type: http
-    server: "158.173.154.2"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-62"
-    type: http
-    server: "45.9.61.18"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-01"
-    type: http
-    server: "193.201.185.63"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-115"
-    type: http
-    server: "132.145.156.67"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-73"
-    type: http
-    server: "217.13.162.5"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-166"
-    type: http
-    server: "54.190.171.30"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-09"
-    type: http
-    server: "84.17.47.149"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "拉脱维亚LV-01"
-    type: http
-    server: "185.219.159.16"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-135"
-    type: http
-    server: "172.183.221.168"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-116"
-    type: http
-    server: "132.145.152.188"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-58"
-    type: http
-    server: "51.15.24.45"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-112"
-    type: http
-    server: "3.239.124.130"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-83"
-    type: http
-    server: "81.171.24.164"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-01"
-    type: http
-    server: "151.115.54.133"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-57"
-    type: http
-    server: "45.91.210.78"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-110"
-    type: http
-    server: "3.228.208.252"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-122"
-    type: http
-    server: "138.197.69.103"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-146"
-    type: http
-    server: "192.154.227.9"
-    port: 3001
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-125"
-    type: http
-    server: "167.172.17.233"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "芬兰FI-10"
-    type: http
-    server: "35.228.73.198"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-02"
-    type: http
-    server: "46.29.140.237"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "AL-03"
-    type: http
-    server: "91.92.250.33"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-84"
-    type: http
-    server: "31.77.157.210"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-60"
-    type: http
-    server: "45.128.27.137"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-77"
-    type: http
-    server: "185.103.17.169"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-128"
-    type: http
-    server: "104.236.195.215"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-117"
-    type: http
-    server: "52.146.66.15"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-82"
-    type: http
-    server: "193.122.51.186"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-72"
-    type: http
-    server: "193.32.2.11"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-82"
-    type: http
-    server: "185.103.17.227"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "英国GB-50"
-    type: http
-    server: "45.154.87.153"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-123"
-    type: http
-    server: "74.235.181.25"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "CR-04"
-    type: http
-    server: "190.211.102.2"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-144"
-    type: http
-    server: "74.208.250.147"
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-95"
-    type: http
-    server: "193.32.2.11"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-74"
-    type: http
-    server: "45.152.211.206"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-81"
-    type: http
-    server: "130.61.177.252"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-164"
-    type: http
-    server: "45.33.55.200"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "巴西BR-02"
-    type: http
-    server: "66.70.143.16"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-121"
-    type: http
-    server: "172.191.23.249"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-69"
-    type: http
-    server: "45.152.209.206"
+    server: "51.15.185.53"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -1008,178 +371,52 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-59"
+  - name: "法国FR-45"
     type: http
-    server: "31.172.173.58"
+    server: "79.137.85.144"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "加拿大CA-15"
+  - name: "爱尔兰IE-01"
     type: http
-    server: "3.97.6.83"
+    server: "34.248.251.170"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "加拿大CA-16"
+  - name: "罗马尼亚RO-20"
     type: http
-    server: "159.203.22.247"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-61"
-    type: http
-    server: "89.207.188.137"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-139"
-    type: http
-    server: "34.132.37.9"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-114"
-    type: http
-    server: "152.70.202.146"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-04"
-    type: http
-    server: "193.201.185.68"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-142"
-    type: http
-    server: "35.184.225.44"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-80"
-    type: http
-    server: "45.91.211.14"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "英国GB-43"
-    type: http
-    server: "212.38.166.169"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "加拿大CA-13"
-    type: http
-    server: "198.100.153.39"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "卢森堡LU-01"
-    type: http
-    server: "188.42.46.2"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "瑞典SE-25"
-    type: http
-    server: "74.241.130.174"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-71"
-    type: http
-    server: "46.229.243.211"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-09"
-    type: http
-    server: "138.199.35.200"
+    server: "193.176.84.22"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "捷克CZ-04"
+  - name: "荷兰NL-01"
     type: http
-    server: "195.181.220.235"
+    server: "51.159.225.196"
+    port: 23856
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-30"
+    type: http
+    server: "138.199.35.203"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-16"
+    type: http
+    server: "138.199.35.217"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-171"
+    type: http
+    server: "47.149.9.211"
     port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-120"
-    type: http
-    server: "150.136.74.90"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "英国GB-54"
-    type: http
-    server: "45.154.87.148"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-233"
-    type: http
-    server: "162.251.237.199"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "CR-01"
-    type: http
-    server: "190.113.112.147"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-14"
-    type: http
-    server: "31.186.85.171"
-    port: 7890
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-52"
-    type: http
-    server: "188.214.107.108"
-    port: 9443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "立陶宛LT-14"
-    type: http
-    server: "89.124.11.9"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-03"
-    type: http
-    server: "193.201.185.155"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "捷克CZ-02"
-    type: http
-    server: "46.229.114.132"
-    port: 40000
     tls: true
     skip-cert-verify: true
     udp: false
@@ -1190,219 +427,51 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-161"
+  - name: "美国US-03"
     type: http
-    server: "66.175.217.189"
-    port: 6666
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-179"
-    type: http
-    server: "205.186.138.13"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "丹麦DK-02"
-    type: http
-    server: "87.238.253.66"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-16"
-    type: http
-    server: "5.255.118.82"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-108"
-    type: http
-    server: "150.136.227.155"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-113"
-    type: http
-    server: "54.144.96.169"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-83"
-    type: http
-    server: "82.98.66.111"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-53"
-    type: http
-    server: "149.12.210.39"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-111"
-    type: http
-    server: "150.136.9.146"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "英国GB-56"
-    type: http
-    server: "94.229.79.82"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "英国GB-55"
-    type: http
-    server: "45.154.87.153"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-39"
-    type: http
-    server: "91.193.106.60"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-62"
-    type: http
-    server: "45.91.209.243"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "葡萄牙PT-01"
-    type: http
-    server: "193.137.38.135"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-81"
-    type: http
-    server: "45.128.27.169"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-79"
-    type: http
-    server: "45.136.230.174"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-63"
-    type: http
-    server: "45.91.209.243"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-56"
-    type: http
-    server: "64.31.39.228"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "CR-02"
-    type: http
-    server: "190.113.112.147"
-    port: 4443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-141"
-    type: http
-    server: "107.152.33.202"
-    port: 8888
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-13"
-    type: http
-    server: "213.241.124.228"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-127"
-    type: http
-    server: "104.236.205.59"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-58"
-    type: http
-    server: "3.72.183.91"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-126"
-    type: http
-    server: "89.117.94.201"
-    port: 80
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-20"
-    type: http
-    server: "138.199.35.216"
+    server: "138.199.35.218"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-66"
+  - name: "美国US-08"
     type: http
-    server: "37.16.74.237"
-    port: 8443
+    server: "138.199.35.198"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-133"
+  - name: "芬兰FI-11"
     type: http
-    server: "149.28.114.68"
+    server: "204.168.146.56"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-163"
+  - name: "荷兰NL-07"
     type: http
-    server: "192.236.244.199"
-    port: 8443
+    server: "84.17.47.150"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-234"
+  - name: "德国DE-82"
     type: http
-    server: "207.5.30.9"
+    server: "193.122.51.186"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-172"
+  - name: "罗马尼亚RO-14"
     type: http
-    server: "51.81.160.114"
-    port: 7443
+    server: "193.176.84.18"
+    port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-59"
+  - name: "美国US-160"
     type: http
-    server: "63.181.33.254"
+    server: "129.153.93.183"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -1414,9 +483,492 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-175"
+  - name: "美国US-235"
     type: http
-    server: "3.91.112.102"
+    server: "159.203.165.195"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "香港HK-06"
+    type: http
+    server: "156.232.13.24"
+    port: 8088
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-39"
+    type: http
+    server: "91.193.106.60"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "捷克CZ-03"
+    type: http
+    server: "80.211.213.46"
+    port: 3129
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "捷克CZ-04"
+    type: http
+    server: "195.181.220.235"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "立陶宛LT-13"
+    type: http
+    server: "185.209.138.16"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-72"
+    type: http
+    server: "193.32.2.11"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-50"
+    type: http
+    server: "141.94.16.250"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-83"
+    type: http
+    server: "81.171.24.164"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-62"
+    type: http
+    server: "45.91.209.243"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-139"
+    type: http
+    server: "34.132.37.9"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-126"
+    type: http
+    server: "89.117.94.201"
+    port: 80
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-02"
+    type: http
+    server: "84.17.47.126"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-58"
+    type: http
+    server: "51.15.24.45"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-57"
+    type: http
+    server: "45.91.210.78"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-81"
+    type: http
+    server: "45.128.27.169"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-109"
+    type: http
+    server: "132.145.147.233"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-10"
+    type: http
+    server: "84.17.47.124"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-161"
+    type: http
+    server: "66.175.217.189"
+    port: 6666
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-113"
+    type: http
+    server: "54.144.96.169"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-121"
+    type: http
+    server: "172.191.23.249"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "罗马尼亚RO-07"
+    type: http
+    server: "193.176.84.26"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "匈牙利HU-01"
+    type: http
+    server: "193.201.185.63"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "波兰PL-01"
+    type: http
+    server: "151.115.54.133"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-123"
+    type: http
+    server: "74.235.181.25"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-110"
+    type: http
+    server: "3.228.208.252"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "AL-03"
+    type: http
+    server: "91.92.250.33"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-117"
+    type: http
+    server: "52.146.66.15"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-116"
+    type: http
+    server: "132.145.152.188"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-142"
+    type: http
+    server: "35.184.225.44"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "卢森堡LU-01"
+    type: http
+    server: "188.42.46.2"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-08"
+    type: http
+    server: "77.221.136.60"
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "加拿大CA-13"
+    type: http
+    server: "198.100.153.39"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "匈牙利HU-03"
+    type: http
+    server: "193.201.185.155"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "瑞典SE-25"
+    type: http
+    server: "74.241.130.174"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-146"
+    type: http
+    server: "192.154.227.9"
+    port: 3001
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "波兰PL-13"
+    type: http
+    server: "213.241.124.228"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-108"
+    type: http
+    server: "150.136.227.155"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "捷克CZ-02"
+    type: http
+    server: "46.229.114.132"
+    port: 40000
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-164"
+    type: http
+    server: "45.33.55.200"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-115"
+    type: http
+    server: "132.145.156.67"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "ME-01"
+    type: http
+    server: "94.102.226.59"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-82"
+    type: http
+    server: "185.103.17.227"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-61"
+    type: http
+    server: "188.226.195.20"
+    port: 8881
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-65"
+    type: http
+    server: "5.2.73.112"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-69"
+    type: http
+    server: "45.152.209.206"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-56"
+    type: http
+    server: "94.229.79.82"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "意大利IT-18"
+    type: http
+    server: "2.228.224.4"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-83"
+    type: http
+    server: "82.98.66.111"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-141"
+    type: http
+    server: "107.152.33.202"
+    port: 8888
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "罗马尼亚RO-40"
+    type: http
+    server: "85.158.220.164"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-71"
+    type: http
+    server: "46.229.243.211"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "CR-02"
+    type: http
+    server: "190.113.112.147"
+    port: 4443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-155"
+    type: http
+    server: "43.153.104.3"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-73"
+    type: http
+    server: "45.91.210.78"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-73"
+    type: http
+    server: "217.13.162.5"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-53"
+    type: http
+    server: "149.12.210.39"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-53"
+    type: http
+    server: "208.115.248.187"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "罗马尼亚RO-37"
+    type: http
+    server: "77.81.71.62"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-125"
+    type: http
+    server: "167.172.17.233"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-101"
+    type: http
+    server: "37.139.2.121"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-184"
+    type: http
+    server: "104.36.250.48"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "巴西BR-04"
+    type: http
+    server: "54.207.141.34"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-58"
+    type: http
+    server: "203.25.108.72"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "立陶宛LT-14"
+    type: http
+    server: "89.124.11.9"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-55"
+    type: http
+    server: "45.154.87.153"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-60"
+    type: http
+    server: "45.128.27.137"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-143"
+    type: http
+    server: "34.148.25.49"
+    port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-84"
+    type: http
+    server: "31.77.157.210"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-127"
+    type: http
+    server: "104.236.205.59"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -1429,714 +981,510 @@ proxy-groups:
       - "手动选择"
       - "智能选择"
       - "德国DE"
-      - "瑞士CH"
-      - "荷兰NL"
       - "法国FR"
-      - "美国US"
-      - "爱尔兰IE"
-      - "斯洛文尼亚SI"
-      - "罗马尼亚RO"
-      - "西班牙ES"
-      - "匈牙利HU"
-      - "拉脱维亚LV"
+      - "荷兰NL"
       - "意大利IT"
+      - "罗马尼亚RO"
+      - "美国US"
       - "波兰PL"
+      - "西班牙ES"
+      - "爱尔兰IE"
       - "芬兰FI"
-      - "立陶宛LT"
-      - "瑞典SE"
-      - "捷克CZ"
-      - "加拿大CA"
-      - "未知AL"
       - "英国GB"
+      - "香港HK"
+      - "捷克CZ"
+      - "立陶宛LT"
+      - "匈牙利HU"
+      - "未知AL"
+      - "卢森堡LU"
+      - "瑞典SE"
+      - "加拿大CA"
+      - "未知ME"
       - "未知CR"
       - "巴西BR"
-      - "卢森堡LU"
-      - "丹麦DK"
-      - "葡萄牙PT"
   - name: "手动选择"
     type: select
     proxies:
-      - "德国DE-51"
-      - "瑞士CH-06"
-      - "德国DE-72"
-      - "德国DE-107"
-      - "德国DE-104"
-      - "荷兰NL-67"
-      - "法国FR-49"
-      - "美国US-188"
+      - "德国DE-76"
+      - "法国FR-40"
+      - "德国DE-103"
       - "法国FR-35"
-      - "德国DE-70"
-      - "爱尔兰IE-01"
-      - "德国DE-109"
-      - "斯洛文尼亚SI-01"
-      - "德国DE-07"
-      - "德国DE-75"
-      - "荷兰NL-64"
-      - "法国FR-45"
-      - "美国US-155"
-      - "罗马尼亚RO-32"
-      - "西班牙ES-10"
-      - "美国US-183"
-      - "匈牙利HU-05"
-      - "荷兰NL-06"
+      - "荷兰NL-67"
+      - "法国FR-43"
+      - "意大利IT-15"
+      - "德国DE-107"
       - "罗马尼亚RO-30"
-      - "荷兰NL-11"
-      - "德国DE-68"
-      - "拉脱维亚LV-02"
-      - "德国DE-66"
+      - "罗马尼亚RO-33"
+      - "美国US-162"
+      - "罗马尼亚RO-32"
+      - "德国DE-51"
+      - "波兰PL-11"
+      - "罗马尼亚RO-38"
+      - "法国FR-42"
+      - "荷兰NL-55"
+      - "德国DE-04"
+      - "美国US-22"
+      - "荷兰NL-70"
+      - "美国US-21"
+      - "德国DE-07"
+      - "美国US-10"
+      - "美国US-19"
+      - "德国DE-05"
+      - "美国US-09"
+      - "美国US-23"
+      - "意大利IT-16"
+      - "德国DE-01"
+      - "罗马尼亚RO-16"
+      - "荷兰NL-06"
+      - "美国US-12"
+      - "荷兰NL-100"
+      - "美国US-11"
+      - "美国US-166"
+      - "荷兰NL-05"
       - "美国US-18"
       - "美国US-07"
-      - "美国US-27"
-      - "荷兰NL-59"
       - "美国US-156"
-      - "美国US-13"
-      - "意大利IT-16"
-      - "荷兰NL-01"
-      - "美国US-06"
-      - "美国US-17"
-      - "美国US-10"
-      - "德国DE-10"
-      - "德国DE-02"
-      - "美国US-08"
-      - "荷兰NL-10"
-      - "罗马尼亚RO-34"
-      - "德国DE-76"
-      - "美国US-19"
-      - "美国US-154"
-      - "德国DE-01"
-      - "法国FR-50"
-      - "法国FR-01"
-      - "美国US-21"
-      - "美国US-171"
-      - "法国FR-26"
-      - "荷兰NL-05"
-      - "德国DE-04"
       - "美国US-152"
       - "西班牙ES-11"
-      - "美国US-30"
-      - "美国US-162"
-      - "美国US-22"
-      - "美国US-23"
-      - "美国US-11"
-      - "美国US-15"
-      - "美国US-167"
-      - "荷兰NL-70"
-      - "荷兰NL-55"
-      - "荷兰NL-02"
-      - "美国US-160"
-      - "美国US-12"
-      - "美国US-124"
+      - "法国FR-49"
+      - "德国DE-10"
+      - "美国US-27"
       - "美国US-165"
+      - "美国US-124"
+      - "美国US-167"
       - "美国US-14"
-      - "德国DE-110"
-      - "美国US-24"
-      - "美国US-153"
-      - "美国US-04"
-      - "美国US-03"
-      - "荷兰NL-03"
-      - "美国US-26"
-      - "波兰PL-11"
-      - "德国DE-67"
-      - "美国US-16"
-      - "荷兰NL-07"
-      - "芬兰FI-11"
-      - "立陶宛LT-13"
-      - "法国FR-27"
-      - "意大利IT-15"
-      - "荷兰NL-18"
-      - "罗马尼亚RO-29"
-      - "法国FR-42"
-      - "德国DE-53"
-      - "荷兰NL-73"
-      - "美国US-107"
-      - "荷兰NL-04"
-      - "德国DE-08"
-      - "捷克CZ-03"
-      - "美国US-109"
-      - "加拿大CA-17"
-      - "美国US-184"
-      - "德国DE-05"
-      - "德国DE-62"
-      - "匈牙利HU-01"
-      - "美国US-115"
-      - "德国DE-73"
-      - "美国US-166"
-      - "荷兰NL-09"
-      - "拉脱维亚LV-01"
-      - "美国US-135"
-      - "美国US-116"
-      - "荷兰NL-58"
-      - "美国US-112"
-      - "荷兰NL-83"
-      - "波兰PL-01"
-      - "荷兰NL-57"
-      - "美国US-110"
-      - "美国US-122"
-      - "美国US-146"
-      - "美国US-125"
-      - "芬兰FI-10"
-      - "匈牙利HU-02"
-      - "AL-03"
-      - "荷兰NL-84"
-      - "荷兰NL-60"
-      - "荷兰NL-77"
-      - "美国US-128"
-      - "美国US-117"
-      - "德国DE-82"
-      - "荷兰NL-72"
-      - "荷兰NL-82"
-      - "英国GB-50"
-      - "美国US-123"
-      - "CR-04"
-      - "美国US-144"
-      - "荷兰NL-95"
-      - "荷兰NL-74"
-      - "德国DE-81"
-      - "美国US-164"
-      - "巴西BR-02"
-      - "美国US-121"
-      - "荷兰NL-69"
+      - "法国FR-26"
       - "美国US-28"
-      - "法国FR-59"
-      - "加拿大CA-15"
-      - "加拿大CA-16"
-      - "德国DE-61"
-      - "美国US-139"
-      - "美国US-114"
-      - "匈牙利HU-04"
-      - "美国US-142"
-      - "荷兰NL-80"
-      - "英国GB-43"
-      - "加拿大CA-13"
-      - "卢森堡LU-01"
-      - "瑞典SE-25"
-      - "荷兰NL-71"
-      - "美国US-09"
-      - "捷克CZ-04"
-      - "美国US-120"
-      - "英国GB-54"
-      - "美国US-233"
-      - "CR-01"
-      - "波兰PL-14"
-      - "德国DE-52"
-      - "立陶宛LT-14"
-      - "匈牙利HU-03"
-      - "捷克CZ-02"
+      - "法国FR-45"
+      - "爱尔兰IE-01"
+      - "罗马尼亚RO-20"
+      - "荷兰NL-01"
+      - "美国US-30"
+      - "美国US-16"
+      - "美国US-171"
       - "美国US-05"
-      - "美国US-161"
-      - "美国US-179"
-      - "丹麦DK-02"
-      - "荷兰NL-16"
-      - "美国US-108"
-      - "美国US-113"
-      - "德国DE-83"
-      - "法国FR-53"
-      - "美国US-111"
-      - "英国GB-56"
-      - "英国GB-55"
-      - "法国FR-39"
-      - "荷兰NL-62"
-      - "葡萄牙PT-01"
-      - "荷兰NL-81"
-      - "荷兰NL-79"
-      - "荷兰NL-63"
-      - "德国DE-56"
-      - "CR-02"
-      - "美国US-141"
-      - "波兰PL-13"
-      - "美国US-127"
-      - "德国DE-58"
-      - "美国US-126"
-      - "美国US-20"
-      - "荷兰NL-66"
-      - "美国US-133"
-      - "美国US-163"
-      - "美国US-234"
-      - "美国US-172"
-      - "德国DE-59"
+      - "美国US-03"
+      - "美国US-08"
+      - "芬兰FI-11"
+      - "荷兰NL-07"
+      - "德国DE-82"
+      - "罗马尼亚RO-14"
+      - "美国US-160"
       - "英国GB-42"
-      - "美国US-175"
+      - "美国US-235"
+      - "香港HK-06"
+      - "法国FR-39"
+      - "捷克CZ-03"
+      - "捷克CZ-04"
+      - "立陶宛LT-13"
+      - "荷兰NL-72"
+      - "法国FR-50"
+      - "荷兰NL-83"
+      - "荷兰NL-62"
+      - "美国US-139"
+      - "美国US-126"
+      - "荷兰NL-02"
+      - "荷兰NL-58"
+      - "荷兰NL-57"
+      - "荷兰NL-81"
+      - "美国US-109"
+      - "荷兰NL-10"
+      - "美国US-161"
+      - "美国US-113"
+      - "美国US-121"
+      - "罗马尼亚RO-07"
+      - "匈牙利HU-01"
+      - "波兰PL-01"
+      - "美国US-123"
+      - "美国US-110"
+      - "AL-03"
+      - "美国US-117"
+      - "美国US-116"
+      - "美国US-142"
+      - "卢森堡LU-01"
+      - "德国DE-08"
+      - "加拿大CA-13"
+      - "匈牙利HU-03"
+      - "瑞典SE-25"
+      - "美国US-146"
+      - "波兰PL-13"
+      - "美国US-108"
+      - "捷克CZ-02"
+      - "美国US-164"
+      - "美国US-115"
+      - "ME-01"
+      - "荷兰NL-82"
+      - "荷兰NL-61"
+      - "荷兰NL-65"
+      - "荷兰NL-69"
+      - "英国GB-56"
+      - "意大利IT-18"
+      - "德国DE-83"
+      - "美国US-141"
+      - "罗马尼亚RO-40"
+      - "荷兰NL-71"
+      - "CR-02"
+      - "美国US-155"
+      - "荷兰NL-73"
+      - "德国DE-73"
+      - "法国FR-53"
+      - "德国DE-53"
+      - "罗马尼亚RO-37"
+      - "美国US-125"
+      - "荷兰NL-101"
+      - "美国US-184"
+      - "巴西BR-04"
+      - "英国GB-58"
+      - "立陶宛LT-14"
+      - "英国GB-55"
+      - "荷兰NL-60"
+      - "美国US-143"
+      - "荷兰NL-84"
+      - "美国US-127"
   - name: "智能选择"
     type: url-test
     proxies:
-      - "德国DE-51"
-      - "瑞士CH-06"
-      - "德国DE-72"
-      - "德国DE-107"
-      - "德国DE-104"
-      - "荷兰NL-67"
-      - "法国FR-49"
-      - "美国US-188"
+      - "德国DE-76"
+      - "法国FR-40"
+      - "德国DE-103"
       - "法国FR-35"
-      - "德国DE-70"
-      - "爱尔兰IE-01"
-      - "德国DE-109"
-      - "斯洛文尼亚SI-01"
-      - "德国DE-07"
-      - "德国DE-75"
-      - "荷兰NL-64"
-      - "法国FR-45"
-      - "美国US-155"
-      - "罗马尼亚RO-32"
-      - "西班牙ES-10"
-      - "美国US-183"
-      - "匈牙利HU-05"
-      - "荷兰NL-06"
+      - "荷兰NL-67"
+      - "法国FR-43"
+      - "意大利IT-15"
+      - "德国DE-107"
       - "罗马尼亚RO-30"
-      - "荷兰NL-11"
-      - "德国DE-68"
-      - "拉脱维亚LV-02"
-      - "德国DE-66"
+      - "罗马尼亚RO-33"
+      - "美国US-162"
+      - "罗马尼亚RO-32"
+      - "德国DE-51"
+      - "波兰PL-11"
+      - "罗马尼亚RO-38"
+      - "法国FR-42"
+      - "荷兰NL-55"
+      - "德国DE-04"
+      - "美国US-22"
+      - "荷兰NL-70"
+      - "美国US-21"
+      - "德国DE-07"
+      - "美国US-10"
+      - "美国US-19"
+      - "德国DE-05"
+      - "美国US-09"
+      - "美国US-23"
+      - "意大利IT-16"
+      - "德国DE-01"
+      - "罗马尼亚RO-16"
+      - "荷兰NL-06"
+      - "美国US-12"
+      - "荷兰NL-100"
+      - "美国US-11"
+      - "美国US-166"
+      - "荷兰NL-05"
       - "美国US-18"
       - "美国US-07"
-      - "美国US-27"
-      - "荷兰NL-59"
       - "美国US-156"
-      - "美国US-13"
-      - "意大利IT-16"
-      - "荷兰NL-01"
-      - "美国US-06"
-      - "美国US-17"
-      - "美国US-10"
-      - "德国DE-10"
-      - "德国DE-02"
-      - "美国US-08"
-      - "荷兰NL-10"
-      - "罗马尼亚RO-34"
-      - "德国DE-76"
-      - "美国US-19"
-      - "美国US-154"
-      - "德国DE-01"
-      - "法国FR-50"
-      - "法国FR-01"
-      - "美国US-21"
-      - "美国US-171"
-      - "法国FR-26"
-      - "荷兰NL-05"
-      - "德国DE-04"
       - "美国US-152"
       - "西班牙ES-11"
-      - "美国US-30"
-      - "美国US-162"
-      - "美国US-22"
-      - "美国US-23"
-      - "美国US-11"
-      - "美国US-15"
-      - "美国US-167"
-      - "荷兰NL-70"
-      - "荷兰NL-55"
-      - "荷兰NL-02"
-      - "美国US-160"
-      - "美国US-12"
-      - "美国US-124"
+      - "法国FR-49"
+      - "德国DE-10"
+      - "美国US-27"
       - "美国US-165"
+      - "美国US-124"
+      - "美国US-167"
       - "美国US-14"
-      - "德国DE-110"
-      - "美国US-24"
-      - "美国US-153"
-      - "美国US-04"
-      - "美国US-03"
-      - "荷兰NL-03"
-      - "美国US-26"
-      - "波兰PL-11"
-      - "德国DE-67"
-      - "美国US-16"
-      - "荷兰NL-07"
-      - "芬兰FI-11"
-      - "立陶宛LT-13"
-      - "法国FR-27"
-      - "意大利IT-15"
-      - "荷兰NL-18"
-      - "罗马尼亚RO-29"
-      - "法国FR-42"
-      - "德国DE-53"
-      - "荷兰NL-73"
-      - "美国US-107"
-      - "荷兰NL-04"
-      - "德国DE-08"
-      - "捷克CZ-03"
-      - "美国US-109"
-      - "加拿大CA-17"
-      - "美国US-184"
-      - "德国DE-05"
-      - "德国DE-62"
-      - "匈牙利HU-01"
-      - "美国US-115"
-      - "德国DE-73"
-      - "美国US-166"
-      - "荷兰NL-09"
-      - "拉脱维亚LV-01"
-      - "美国US-135"
-      - "美国US-116"
-      - "荷兰NL-58"
-      - "美国US-112"
-      - "荷兰NL-83"
-      - "波兰PL-01"
-      - "荷兰NL-57"
-      - "美国US-110"
-      - "美国US-122"
-      - "美国US-146"
-      - "美国US-125"
-      - "芬兰FI-10"
-      - "匈牙利HU-02"
-      - "AL-03"
-      - "荷兰NL-84"
-      - "荷兰NL-60"
-      - "荷兰NL-77"
-      - "美国US-128"
-      - "美国US-117"
-      - "德国DE-82"
-      - "荷兰NL-72"
-      - "荷兰NL-82"
-      - "英国GB-50"
-      - "美国US-123"
-      - "CR-04"
-      - "美国US-144"
-      - "荷兰NL-95"
-      - "荷兰NL-74"
-      - "德国DE-81"
-      - "美国US-164"
-      - "巴西BR-02"
-      - "美国US-121"
-      - "荷兰NL-69"
+      - "法国FR-26"
       - "美国US-28"
-      - "法国FR-59"
-      - "加拿大CA-15"
-      - "加拿大CA-16"
-      - "德国DE-61"
-      - "美国US-139"
-      - "美国US-114"
-      - "匈牙利HU-04"
-      - "美国US-142"
-      - "荷兰NL-80"
-      - "英国GB-43"
-      - "加拿大CA-13"
-      - "卢森堡LU-01"
-      - "瑞典SE-25"
-      - "荷兰NL-71"
-      - "美国US-09"
-      - "捷克CZ-04"
-      - "美国US-120"
-      - "英国GB-54"
-      - "美国US-233"
-      - "CR-01"
-      - "波兰PL-14"
-      - "德国DE-52"
-      - "立陶宛LT-14"
-      - "匈牙利HU-03"
-      - "捷克CZ-02"
+      - "法国FR-45"
+      - "爱尔兰IE-01"
+      - "罗马尼亚RO-20"
+      - "荷兰NL-01"
+      - "美国US-30"
+      - "美国US-16"
+      - "美国US-171"
       - "美国US-05"
-      - "美国US-161"
-      - "美国US-179"
-      - "丹麦DK-02"
-      - "荷兰NL-16"
-      - "美国US-108"
-      - "美国US-113"
-      - "德国DE-83"
-      - "法国FR-53"
-      - "美国US-111"
-      - "英国GB-56"
-      - "英国GB-55"
-      - "法国FR-39"
-      - "荷兰NL-62"
-      - "葡萄牙PT-01"
-      - "荷兰NL-81"
-      - "荷兰NL-79"
-      - "荷兰NL-63"
-      - "德国DE-56"
-      - "CR-02"
-      - "美国US-141"
-      - "波兰PL-13"
-      - "美国US-127"
-      - "德国DE-58"
-      - "美国US-126"
-      - "美国US-20"
-      - "荷兰NL-66"
-      - "美国US-133"
-      - "美国US-163"
-      - "美国US-234"
-      - "美国US-172"
-      - "德国DE-59"
+      - "美国US-03"
+      - "美国US-08"
+      - "芬兰FI-11"
+      - "荷兰NL-07"
+      - "德国DE-82"
+      - "罗马尼亚RO-14"
+      - "美国US-160"
       - "英国GB-42"
-      - "美国US-175"
+      - "美国US-235"
+      - "香港HK-06"
+      - "法国FR-39"
+      - "捷克CZ-03"
+      - "捷克CZ-04"
+      - "立陶宛LT-13"
+      - "荷兰NL-72"
+      - "法国FR-50"
+      - "荷兰NL-83"
+      - "荷兰NL-62"
+      - "美国US-139"
+      - "美国US-126"
+      - "荷兰NL-02"
+      - "荷兰NL-58"
+      - "荷兰NL-57"
+      - "荷兰NL-81"
+      - "美国US-109"
+      - "荷兰NL-10"
+      - "美国US-161"
+      - "美国US-113"
+      - "美国US-121"
+      - "罗马尼亚RO-07"
+      - "匈牙利HU-01"
+      - "波兰PL-01"
+      - "美国US-123"
+      - "美国US-110"
+      - "AL-03"
+      - "美国US-117"
+      - "美国US-116"
+      - "美国US-142"
+      - "卢森堡LU-01"
+      - "德国DE-08"
+      - "加拿大CA-13"
+      - "匈牙利HU-03"
+      - "瑞典SE-25"
+      - "美国US-146"
+      - "波兰PL-13"
+      - "美国US-108"
+      - "捷克CZ-02"
+      - "美国US-164"
+      - "美国US-115"
+      - "ME-01"
+      - "荷兰NL-82"
+      - "荷兰NL-61"
+      - "荷兰NL-65"
+      - "荷兰NL-69"
+      - "英国GB-56"
+      - "意大利IT-18"
+      - "德国DE-83"
+      - "美国US-141"
+      - "罗马尼亚RO-40"
+      - "荷兰NL-71"
+      - "CR-02"
+      - "美国US-155"
+      - "荷兰NL-73"
+      - "德国DE-73"
+      - "法国FR-53"
+      - "德国DE-53"
+      - "罗马尼亚RO-37"
+      - "美国US-125"
+      - "荷兰NL-101"
+      - "美国US-184"
+      - "巴西BR-04"
+      - "英国GB-58"
+      - "立陶宛LT-14"
+      - "英国GB-55"
+      - "荷兰NL-60"
+      - "美国US-143"
+      - "荷兰NL-84"
+      - "美国US-127"
     url: http://www.gstatic.com/generate_204
     interval: 3600
     lazy: true
   - name: "德国DE"
     type: select
     proxies:
-      - "德国DE-51"
-      - "德国DE-72"
-      - "德国DE-107"
-      - "德国DE-104"
-      - "德国DE-70"
-      - "德国DE-109"
-      - "德国DE-07"
-      - "德国DE-75"
-      - "德国DE-68"
-      - "德国DE-66"
-      - "德国DE-10"
-      - "德国DE-02"
       - "德国DE-76"
-      - "德国DE-01"
+      - "德国DE-103"
+      - "德国DE-107"
+      - "德国DE-51"
       - "德国DE-04"
-      - "德国DE-110"
-      - "德国DE-67"
-      - "德国DE-53"
+      - "德国DE-07"
       - "德国DE-05"
-      - "德国DE-62"
-      - "德国DE-73"
+      - "德国DE-01"
+      - "德国DE-10"
       - "德国DE-82"
-      - "德国DE-81"
-      - "德国DE-61"
-      - "德国DE-52"
       - "德国DE-83"
-      - "德国DE-56"
-      - "德国DE-58"
-      - "德国DE-59"
-  - name: "瑞士CH"
+      - "德国DE-73"
+      - "德国DE-53"
+  - name: "法国FR"
     type: select
     proxies:
-      - "瑞士CH-06"
+      - "法国FR-40"
+      - "法国FR-35"
+      - "法国FR-43"
+      - "法国FR-42"
+      - "法国FR-49"
+      - "法国FR-26"
+      - "法国FR-45"
+      - "法国FR-39"
+      - "法国FR-50"
+      - "法国FR-53"
   - name: "荷兰NL"
     type: select
     proxies:
       - "荷兰NL-67"
-      - "荷兰NL-64"
-      - "荷兰NL-06"
-      - "荷兰NL-11"
-      - "荷兰NL-59"
-      - "荷兰NL-01"
-      - "荷兰NL-10"
-      - "荷兰NL-05"
-      - "荷兰NL-70"
       - "荷兰NL-55"
-      - "荷兰NL-02"
-      - "荷兰NL-03"
+      - "荷兰NL-70"
+      - "荷兰NL-06"
+      - "荷兰NL-100"
+      - "荷兰NL-05"
+      - "荷兰NL-01"
       - "荷兰NL-07"
-      - "荷兰NL-18"
-      - "荷兰NL-73"
-      - "荷兰NL-04"
-      - "荷兰NL-09"
-      - "荷兰NL-58"
-      - "荷兰NL-83"
-      - "荷兰NL-57"
-      - "荷兰NL-84"
-      - "荷兰NL-60"
-      - "荷兰NL-77"
       - "荷兰NL-72"
-      - "荷兰NL-82"
-      - "荷兰NL-95"
-      - "荷兰NL-74"
-      - "荷兰NL-69"
-      - "荷兰NL-80"
-      - "荷兰NL-71"
-      - "荷兰NL-16"
+      - "荷兰NL-83"
       - "荷兰NL-62"
+      - "荷兰NL-02"
+      - "荷兰NL-58"
+      - "荷兰NL-57"
       - "荷兰NL-81"
-      - "荷兰NL-79"
-      - "荷兰NL-63"
-      - "荷兰NL-66"
-  - name: "法国FR"
-    type: select
-    proxies:
-      - "法国FR-49"
-      - "法国FR-35"
-      - "法国FR-45"
-      - "法国FR-50"
-      - "法国FR-01"
-      - "法国FR-26"
-      - "法国FR-27"
-      - "法国FR-42"
-      - "法国FR-59"
-      - "法国FR-53"
-      - "法国FR-39"
-  - name: "美国US"
-    type: select
-    proxies:
-      - "美国US-188"
-      - "美国US-155"
-      - "美国US-183"
-      - "美国US-18"
-      - "美国US-07"
-      - "美国US-27"
-      - "美国US-156"
-      - "美国US-13"
-      - "美国US-06"
-      - "美国US-17"
-      - "美国US-10"
-      - "美国US-08"
-      - "美国US-19"
-      - "美国US-154"
-      - "美国US-21"
-      - "美国US-171"
-      - "美国US-152"
-      - "美国US-30"
-      - "美国US-162"
-      - "美国US-22"
-      - "美国US-23"
-      - "美国US-11"
-      - "美国US-15"
-      - "美国US-167"
-      - "美国US-160"
-      - "美国US-12"
-      - "美国US-124"
-      - "美国US-165"
-      - "美国US-14"
-      - "美国US-24"
-      - "美国US-153"
-      - "美国US-04"
-      - "美国US-03"
-      - "美国US-26"
-      - "美国US-16"
-      - "美国US-107"
-      - "美国US-109"
-      - "美国US-184"
-      - "美国US-115"
-      - "美国US-166"
-      - "美国US-135"
-      - "美国US-116"
-      - "美国US-112"
-      - "美国US-110"
-      - "美国US-122"
-      - "美国US-146"
-      - "美国US-125"
-      - "美国US-128"
-      - "美国US-117"
-      - "美国US-123"
-      - "美国US-144"
-      - "美国US-164"
-      - "美国US-121"
-      - "美国US-28"
-      - "美国US-139"
-      - "美国US-114"
-      - "美国US-142"
-      - "美国US-09"
-      - "美国US-120"
-      - "美国US-233"
-      - "美国US-05"
-      - "美国US-161"
-      - "美国US-179"
-      - "美国US-108"
-      - "美国US-113"
-      - "美国US-111"
-      - "美国US-141"
-      - "美国US-127"
-      - "美国US-126"
-      - "美国US-20"
-      - "美国US-133"
-      - "美国US-163"
-      - "美国US-234"
-      - "美国US-172"
-      - "美国US-175"
-  - name: "爱尔兰IE"
-    type: select
-    proxies:
-      - "爱尔兰IE-01"
-  - name: "斯洛文尼亚SI"
-    type: select
-    proxies:
-      - "斯洛文尼亚SI-01"
-  - name: "罗马尼亚RO"
-    type: select
-    proxies:
-      - "罗马尼亚RO-32"
-      - "罗马尼亚RO-30"
-      - "罗马尼亚RO-34"
-      - "罗马尼亚RO-29"
-  - name: "西班牙ES"
-    type: select
-    proxies:
-      - "西班牙ES-10"
-      - "西班牙ES-11"
-  - name: "匈牙利HU"
-    type: select
-    proxies:
-      - "匈牙利HU-05"
-      - "匈牙利HU-01"
-      - "匈牙利HU-02"
-      - "匈牙利HU-04"
-      - "匈牙利HU-03"
-  - name: "拉脱维亚LV"
-    type: select
-    proxies:
-      - "拉脱维亚LV-02"
-      - "拉脱维亚LV-01"
+      - "荷兰NL-10"
+      - "荷兰NL-82"
+      - "荷兰NL-61"
+      - "荷兰NL-65"
+      - "荷兰NL-69"
+      - "荷兰NL-71"
+      - "荷兰NL-73"
+      - "荷兰NL-101"
+      - "荷兰NL-60"
+      - "荷兰NL-84"
   - name: "意大利IT"
     type: select
     proxies:
-      - "意大利IT-16"
       - "意大利IT-15"
+      - "意大利IT-16"
+      - "意大利IT-18"
+  - name: "罗马尼亚RO"
+    type: select
+    proxies:
+      - "罗马尼亚RO-30"
+      - "罗马尼亚RO-33"
+      - "罗马尼亚RO-32"
+      - "罗马尼亚RO-38"
+      - "罗马尼亚RO-16"
+      - "罗马尼亚RO-20"
+      - "罗马尼亚RO-14"
+      - "罗马尼亚RO-07"
+      - "罗马尼亚RO-40"
+      - "罗马尼亚RO-37"
+  - name: "美国US"
+    type: select
+    proxies:
+      - "美国US-162"
+      - "美国US-22"
+      - "美国US-21"
+      - "美国US-10"
+      - "美国US-19"
+      - "美国US-09"
+      - "美国US-23"
+      - "美国US-12"
+      - "美国US-11"
+      - "美国US-166"
+      - "美国US-18"
+      - "美国US-07"
+      - "美国US-156"
+      - "美国US-152"
+      - "美国US-27"
+      - "美国US-165"
+      - "美国US-124"
+      - "美国US-167"
+      - "美国US-14"
+      - "美国US-28"
+      - "美国US-30"
+      - "美国US-16"
+      - "美国US-171"
+      - "美国US-05"
+      - "美国US-03"
+      - "美国US-08"
+      - "美国US-160"
+      - "美国US-235"
+      - "美国US-139"
+      - "美国US-126"
+      - "美国US-109"
+      - "美国US-161"
+      - "美国US-113"
+      - "美国US-121"
+      - "美国US-123"
+      - "美国US-110"
+      - "美国US-117"
+      - "美国US-116"
+      - "美国US-142"
+      - "美国US-146"
+      - "美国US-108"
+      - "美国US-164"
+      - "美国US-115"
+      - "美国US-141"
+      - "美国US-155"
+      - "美国US-125"
+      - "美国US-184"
+      - "美国US-143"
+      - "美国US-127"
   - name: "波兰PL"
     type: select
     proxies:
       - "波兰PL-11"
       - "波兰PL-01"
-      - "波兰PL-14"
       - "波兰PL-13"
+  - name: "西班牙ES"
+    type: select
+    proxies:
+      - "西班牙ES-11"
+  - name: "爱尔兰IE"
+    type: select
+    proxies:
+      - "爱尔兰IE-01"
   - name: "芬兰FI"
     type: select
     proxies:
       - "芬兰FI-11"
-      - "芬兰FI-10"
-  - name: "立陶宛LT"
+  - name: "英国GB"
     type: select
     proxies:
-      - "立陶宛LT-13"
-      - "立陶宛LT-14"
-  - name: "瑞典SE"
+      - "英国GB-42"
+      - "英国GB-56"
+      - "英国GB-58"
+      - "英国GB-55"
+  - name: "香港HK"
     type: select
     proxies:
-      - "德国DE-08"
-      - "瑞典SE-25"
+      - "香港HK-06"
   - name: "捷克CZ"
     type: select
     proxies:
       - "捷克CZ-03"
       - "捷克CZ-04"
       - "捷克CZ-02"
-  - name: "加拿大CA"
+  - name: "立陶宛LT"
     type: select
     proxies:
-      - "加拿大CA-17"
-      - "加拿大CA-15"
-      - "加拿大CA-16"
-      - "加拿大CA-13"
+      - "立陶宛LT-13"
+      - "立陶宛LT-14"
+  - name: "匈牙利HU"
+    type: select
+    proxies:
+      - "匈牙利HU-01"
+      - "匈牙利HU-03"
   - name: "未知AL"
     type: select
     proxies:
       - "AL-03"
-  - name: "英国GB"
-    type: select
-    proxies:
-      - "英国GB-50"
-      - "英国GB-43"
-      - "英国GB-54"
-      - "英国GB-56"
-      - "英国GB-55"
-      - "英国GB-42"
-  - name: "未知CR"
-    type: select
-    proxies:
-      - "CR-04"
-      - "CR-01"
-      - "CR-02"
-  - name: "巴西BR"
-    type: select
-    proxies:
-      - "巴西BR-02"
   - name: "卢森堡LU"
     type: select
     proxies:
       - "卢森堡LU-01"
-  - name: "丹麦DK"
+  - name: "瑞典SE"
     type: select
     proxies:
-      - "丹麦DK-02"
-  - name: "葡萄牙PT"
+      - "德国DE-08"
+      - "瑞典SE-25"
+  - name: "加拿大CA"
     type: select
     proxies:
-      - "葡萄牙PT-01"
+      - "加拿大CA-13"
+  - name: "未知ME"
+    type: select
+    proxies:
+      - "ME-01"
+  - name: "未知CR"
+    type: select
+    proxies:
+      - "CR-02"
+  - name: "巴西BR"
+    type: select
+    proxies:
+      - "巴西BR-04"
 
 rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
