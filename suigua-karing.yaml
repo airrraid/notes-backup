@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 06:36 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 06:37 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -973,7 +973,7 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "台湾TW001"
+  - name: "台湾TW001 4.27MB/s 纯净"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 1443
     server: twmoon1-cdn-route.couldflare-cdn.com
@@ -982,7 +982,7 @@ proxies:
     type: http
     udp: true
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW002"
+  - name: "台湾TW002 3.68MB/s 纯净"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 1443
     server: twmoon1-cdn-route.couldflare-cdn.com
@@ -990,14 +990,14 @@ proxies:
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW003"
+  - name: "台湾TW003 2.96MB/s 纯净"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 443
     server: tw4-cdn-route.couldflare-cdn.com
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW004"
+  - name: "台湾TW004 1.97MB/s 危险"
     client-fingerprint: chrome
     password: "0324fbc29561"
     port: 443
@@ -1007,7 +1007,7 @@ proxies:
     sni: px.ads.linkedin.com
     tls: true
     type: anytls
-  - name: "台湾TW005"
+  - name: "台湾TW005 1.67MB/s 纯净"
     password: "0324fbc29561"
     port: 443
     server: a54ge.df6h451rh.xin
@@ -1016,14 +1016,14 @@ proxies:
     type: anytls
     udp: true
     username: "0324fbc29561"
-  - name: "台湾TW006"
+  - name: "台湾TW006 1.11MB/s 纯净"
     password: "0324fbc29561"
     port: 443
     server: a54ge.df6h451rh.xin
     skip-cert-verify: true
     type: anytls
     udp: true
-  - name: "台湾TW007"
+  - name: "台湾TW007 0.96MB/s 纯净"
     client-fingerprint: chrome
     password: "2902c46c8493"
     port: 443
@@ -1032,7 +1032,7 @@ proxies:
     sni: px.ads.linkedin.com
     type: anytls
     udp: true
-  - name: "台湾TW008"
+  - name: "台湾TW008 0.92MB/s 危险"
     password: "0324fbc29561"
     port: 443
     server: mfjh645drfj1dr6j5.df6h451rh.xin
@@ -1041,7 +1041,7 @@ proxies:
     type: anytls
     udp: true
     username: "0324fbc29561"
-  - name: "台湾TW009"
+  - name: "台湾TW009 0.9MB/s 纯净"
     type: anytls
     server: a54ge.df6h451rh.xin
     port: 443
@@ -1052,14 +1052,14 @@ proxies:
     header-type: none
     skip-cert-verify: true
     sni: docs.microsoft.com
-  - name: "台湾TW010"
+  - name: "台湾TW010 0.79MB/s 纯净"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
     password: "2902c46c8493"
     tls: true
     skip-cert-verify: true
-  - name: "台湾TW014"
+  - name: "台湾TW014 0.59MB/s 纯净"
     password: "2902c46c8493"
     port: 443
     server: rtifgjdr.df6h451rh.xin
@@ -1067,7 +1067,7 @@ proxies:
     sni: docs.microsoft.com
     type: anytls
     udp: true
-  - name: "台湾TW015"
+  - name: "台湾TW015 0.47MB/s 危险"
     client-fingerprint: chrome
     password: "0324fbc29561"
     port: 443
@@ -1077,7 +1077,7 @@ proxies:
     sni: px.ads.linkedin.com
     tls: true
     type: anytls
-  - name: "台湾TW016"
+  - name: "台湾TW016 0.18MB/s 纯净"
     password: "exaxgqkKkd0TAMrCxeonWg=="
     port: 443
     server: tw4-cdn-route.couldflare-cdn.com
@@ -1085,7 +1085,7 @@ proxies:
     tls: true
     type: http
     username: "mrwdfNTD8M79LCukCieldrqZWqs="
-  - name: "台湾TW017"
+  - name: "台湾TW017 测速未知 纯净"
     type: anytls
     server: er8u54dh.df6h451rh.xin
     port: 443
@@ -1265,37 +1265,37 @@ proxy-groups:
       - "美国US-143 纯净"
       - "荷兰NL-84 危险"
       - "美国US-127 中性"
-      - "台湾TW001"
-      - "台湾TW002"
-      - "台湾TW003"
-      - "台湾TW004"
-      - "台湾TW005"
-      - "台湾TW006"
-      - "台湾TW007"
-      - "台湾TW008"
-      - "台湾TW009"
-      - "台湾TW010"
-      - "台湾TW014"
-      - "台湾TW015"
-      - "台湾TW016"
-      - "台湾TW017"
+      - "台湾TW001 4.27MB/s 纯净"
+      - "台湾TW002 3.68MB/s 纯净"
+      - "台湾TW003 2.96MB/s 纯净"
+      - "台湾TW004 1.97MB/s 危险"
+      - "台湾TW005 1.67MB/s 纯净"
+      - "台湾TW006 1.11MB/s 纯净"
+      - "台湾TW007 0.96MB/s 纯净"
+      - "台湾TW008 0.92MB/s 危险"
+      - "台湾TW009 0.9MB/s 纯净"
+      - "台湾TW010 0.79MB/s 纯净"
+      - "台湾TW014 0.59MB/s 纯净"
+      - "台湾TW015 0.47MB/s 危险"
+      - "台湾TW016 0.18MB/s 纯净"
+      - "台湾TW017 测速未知 纯净"
   - name: "台湾"
     type: url-test
     proxies:
-      - "台湾TW001"
-      - "台湾TW002"
-      - "台湾TW003"
-      - "台湾TW004"
-      - "台湾TW005"
-      - "台湾TW006"
-      - "台湾TW007"
-      - "台湾TW008"
-      - "台湾TW009"
-      - "台湾TW010"
-      - "台湾TW014"
-      - "台湾TW015"
-      - "台湾TW016"
-      - "台湾TW017"
+      - "台湾TW001 4.27MB/s 纯净"
+      - "台湾TW002 3.68MB/s 纯净"
+      - "台湾TW003 2.96MB/s 纯净"
+      - "台湾TW004 1.97MB/s 危险"
+      - "台湾TW005 1.67MB/s 纯净"
+      - "台湾TW006 1.11MB/s 纯净"
+      - "台湾TW007 0.96MB/s 纯净"
+      - "台湾TW008 0.92MB/s 危险"
+      - "台湾TW009 0.9MB/s 纯净"
+      - "台湾TW010 0.79MB/s 纯净"
+      - "台湾TW014 0.59MB/s 纯净"
+      - "台湾TW015 0.47MB/s 危险"
+      - "台湾TW016 0.18MB/s 纯净"
+      - "台湾TW017 测速未知 纯净"
     url: http://www.gstatic.com/generate_204
     interval: 3600
     lazy: true
