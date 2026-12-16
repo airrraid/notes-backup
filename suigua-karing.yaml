@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 08:19 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 08:30 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1100,9 +1100,9 @@ proxy-groups:
   - name: "确认组别"
     type: select
     proxies:
+      - "台湾"
       - "手动选择"
       - "智能选择"
-      - "台湾"
       - "AI美国"
       - "德国DE"
       - "法国FR"
@@ -1126,6 +1126,26 @@ proxy-groups:
       - "未知ME"
       - "未知CR"
       - "巴西BR"
+  - name: "台湾"
+    type: url-test
+    proxies:
+      - "台湾TW001 4.27MB/s 纯净"
+      - "台湾TW002 3.68MB/s 纯净"
+      - "台湾TW003 2.96MB/s 纯净"
+      - "台湾TW004 1.97MB/s 危险"
+      - "台湾TW005 1.67MB/s 纯净"
+      - "台湾TW006 1.11MB/s 纯净"
+      - "台湾TW007 0.96MB/s 纯净"
+      - "台湾TW008 0.92MB/s 危险"
+      - "台湾TW009 0.9MB/s 纯净"
+      - "台湾TW010 0.79MB/s 纯净"
+      - "台湾TW014 0.59MB/s 纯净"
+      - "台湾TW015 0.47MB/s 危险"
+      - "台湾TW016 0.18MB/s 纯净"
+      - "台湾TW017 测速未知 纯净"
+    url: http://www.gstatic.com/generate_204
+    interval: 3600
+    lazy: true
   - name: "手动选择"
     type: select
     proxies:
@@ -1279,26 +1299,6 @@ proxy-groups:
       - "台湾TW015 0.47MB/s 危险"
       - "台湾TW016 0.18MB/s 纯净"
       - "台湾TW017 测速未知 纯净"
-  - name: "台湾"
-    type: url-test
-    proxies:
-      - "台湾TW001 4.27MB/s 纯净"
-      - "台湾TW002 3.68MB/s 纯净"
-      - "台湾TW003 2.96MB/s 纯净"
-      - "台湾TW004 1.97MB/s 危险"
-      - "台湾TW005 1.67MB/s 纯净"
-      - "台湾TW006 1.11MB/s 纯净"
-      - "台湾TW007 0.96MB/s 纯净"
-      - "台湾TW008 0.92MB/s 危险"
-      - "台湾TW009 0.9MB/s 纯净"
-      - "台湾TW010 0.79MB/s 纯净"
-      - "台湾TW014 0.59MB/s 纯净"
-      - "台湾TW015 0.47MB/s 危险"
-      - "台湾TW016 0.18MB/s 纯净"
-      - "台湾TW017 测速未知 纯净"
-    url: http://www.gstatic.com/generate_204
-    interval: 3600
-    lazy: true
   - name: "AI美国"
     type: url-test
     proxies:
