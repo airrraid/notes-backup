@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 08:12 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-16 08:19 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -1683,7 +1683,6 @@ proxy-groups:
 
 rules:
   - AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
-  - DOMAIN-SUFFIX,1tv41.icu,DIRECT
   - DOMAIN-SUFFIX,webtoons.com,台湾
   - DOMAIN-SUFFIX,chatgpt.com,AI美国
   - DOMAIN-SUFFIX,openai.com,AI美国
