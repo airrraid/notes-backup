@@ -1,4 +1,4 @@
-# 碎瓜Karing · 2026-12-16 21:19 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
+# 碎瓜Karing · 2026-12-17 04:00 路由器自给自足 · 只 for 学习/看视频，勿登录任何账号
 mixed-port: 7890
 allow-lan: false
 mode: rule
@@ -7,23 +7,79 @@ ipv6: false
 unified-delay: true
 
 proxies:
-  - name: "德国DE-76 纯净"
+  - name: "HTTP-22 纯净"
     type: http
-    server: "88.198.122.50"
-    port: 8443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-40 危险"
-    type: http
-    server: "144.91.80.51"
+    server: "38.28.185.196"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-103 纯净"
+  - name: "HTTP-23 纯净"
     type: http
-    server: "198.40.90.50"
+    server: "38.28.185.152"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-24 纯净"
+    type: http
+    server: "38.28.185.197"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-25 纯净"
+    type: http
+    server: "38.28.185.215"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-26 纯净"
+    type: http
+    server: "38.28.185.205"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-107 纯净"
+    type: http
+    server: "193.203.16.6"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-27 纯净"
+    type: http
+    server: "38.28.185.178"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-43 纯净"
+    type: http
+    server: "164.132.229.148"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-28 纯净"
+    type: http
+    server: "38.28.185.134"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-45 纯净"
+    type: http
+    server: "79.137.85.144"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-72 纯净"
+    type: http
+    server: "136.243.255.55"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -42,51 +98,93 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-43 纯净"
+  - name: "斯洛文尼亚SI-01 纯净"
     type: http
-    server: "164.132.229.148"
+    server: "193.77.81.97"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "意大利IT-15 危险"
+  - name: "HTTP-29 纯净"
     type: http
-    server: "45.155.68.139"
+    server: "217.237.171.227"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-107 纯净"
+  - name: "法国FR-49 纯净"
     type: http
-    server: "193.203.16.6"
+    server: "141.94.16.4"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-30 纯净"
+  - name: "HTTP-30 纯净"
     type: http
-    server: "193.176.84.8"
+    server: "38.28.185.157"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-31 纯净"
+    type: http
+    server: "137.175.22.49"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-58 纯净"
+    type: http
+    server: "3.72.183.91"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-07 危险"
+    type: http
+    server: "158.173.154.4"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-33 纯净"
+  - name: "德国DE-68 纯净"
     type: http
-    server: "193.176.84.12"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-162 纯净"
-    type: http
-    server: "20.94.247.224"
+    server: "136.243.40.184"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-32 纯净"
+  - name: "美国US-171 纯净"
     type: http
-    server: "193.176.84.11"
+    server: "47.149.9.211"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-04 危险"
+    type: http
+    server: "158.173.154.1"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-42 纯净"
+    type: http
+    server: "3.10.161.152"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-32 纯净"
+    type: http
+    server: "38.28.185.139"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-10 危险"
+    type: http
+    server: "158.173.154.3"
     port: 9002
     tls: true
     skip-cert-verify: true
@@ -98,86 +196,121 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "波兰PL-11 纯净"
-    type: http
-    server: "217.96.36.36"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-38 纯净"
-    type: http
-    server: "193.176.84.10"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "法国FR-42 纯净"
-    type: http
-    server: "51.38.179.176"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-55 纯净"
-    type: http
-    server: "77.238.226.173"
-    port: 5995
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-04 危险"
-    type: http
-    server: "158.173.154.1"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-22 危险"
-    type: http
-    server: "138.199.35.214"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-70 纯净"
-    type: http
-    server: "51.159.225.197"
-    port: 19362
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-21 危险"
-    type: http
-    server: "138.199.35.201"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-07 危险"
-    type: http
-    server: "158.173.154.4"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-10 危险"
-    type: http
-    server: "138.199.35.196"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-19 危险"
-    type: http
-    server: "138.199.35.197"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
   - name: "德国DE-05 危险"
     type: http
     server: "158.173.154.2"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-04 危险"
+    type: http
+    server: "84.17.47.123"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-33 纯净"
+    type: http
+    server: "137.175.22.46"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-34 纯净"
+    type: http
+    server: "38.28.193.191"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-162 纯净"
+    type: http
+    server: "20.94.247.224"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-35 危险"
+    type: http
+    server: "37.203.35.6"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-36 纯净"
+    type: http
+    server: "94.23.84.132"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-18 危险"
+    type: http
+    server: "138.199.35.199"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-02 纯净"
+    type: http
+    server: "193.233.75.115"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-37 纯净"
+    type: http
+    server: "213.214.134.50"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "西班牙ES-10 纯净"
+    type: http
+    server: "88.12.29.14"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-01 危险"
+    type: http
+    server: "158.173.154.5"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-15 危险"
+    type: http
+    server: "138.199.35.207"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-28 危险"
+    type: http
+    server: "138.199.35.220"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-59 纯净"
+    type: http
+    server: "63.181.33.254"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-38 纯净"
+    type: http
+    server: "100.21.71.191"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-14 危险"
+    type: http
+    server: "138.199.35.210"
     port: 9002
     tls: true
     skip-cert-verify: true
@@ -196,30 +329,9 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "意大利IT-16 纯净"
+  - name: "美国US-10 危险"
     type: http
-    server: "194.243.172.243"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-01 危险"
-    type: http
-    server: "158.173.154.5"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-16 纯净"
-    type: http
-    server: "193.176.84.37"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-06 中性"
-    type: http
-    server: "84.17.47.125"
+    server: "138.199.35.196"
     port: 9002
     tls: true
     skip-cert-verify: true
@@ -231,80 +343,108 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-100 纯净"
+  - name: "HTTP-39 纯净"
     type: http
-    server: "191.101.189.40"
-    port: 8080
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-11 危险"
-    type: http
-    server: "138.199.35.205"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-166 纯净"
-    type: http
-    server: "54.190.171.30"
+    server: "13.65.27.74"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-05 中性"
+  - name: "美国US-03 危险"
     type: http
-    server: "84.17.47.147"
+    server: "138.199.35.218"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-18 危险"
+  - name: "美国US-06 危险"
     type: http
-    server: "138.199.35.199"
+    server: "138.199.35.202"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-07 危险"
+  - name: "美国US-26 危险"
     type: http
-    server: "138.199.35.215"
+    server: "138.199.35.195"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-156 纯净"
+  - name: "美国US-17 危险"
     type: http
-    server: "147.224.43.246"
+    server: "138.199.35.204"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "意大利IT-15 危险"
+    type: http
+    server: "45.155.68.139"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-152 中性"
+  - name: "德国DE-103 纯净"
     type: http
-    server: "205.185.125.136"
-    port: 8888
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "西班牙ES-11 纯净"
-    type: http
-    server: "213.96.140.33"
+    server: "198.40.90.50"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-49 纯净"
+  - name: "美国US-24 危险"
     type: http
-    server: "141.94.16.4"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-10 危险"
-    type: http
-    server: "158.173.154.3"
+    server: "138.199.35.212"
     port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-40 纯净"
+    type: http
+    server: "38.28.193.122"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-41 纯净"
+    type: http
+    server: "185.254.199.113"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-16 危险"
+    type: http
+    server: "138.199.35.217"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-01 纯净"
+    type: http
+    server: "87.98.174.157"
+    port: 6103
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-76 纯净"
+    type: http
+    server: "45.91.211.14"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-154 纯净"
+    type: http
+    server: "35.89.254.112"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-42 纯净"
+    type: http
+    server: "137.175.22.96"
+    port: 443
     tls: true
     skip-cert-verify: true
     udp: false
@@ -315,16 +455,37 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-165 纯净"
+  - name: "荷兰NL-55 纯净"
     type: http
-    server: "161.153.32.63"
-    port: 30000
+    server: "77.238.226.173"
+    port: 5995
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-124 危险"
+  - name: "荷兰NL-58 纯净"
     type: http
-    server: "20.7.147.69"
+    server: "51.15.24.45"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-21 危险"
+    type: http
+    server: "138.199.35.201"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-43 纯净"
+    type: http
+    server: "137.175.22.56"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-44 纯净"
+    type: http
+    server: "100.20.117.16"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -336,86 +497,30 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-14 危险"
+  - name: "荷兰NL-11 中性"
     type: http
-    server: "138.199.35.210"
+    server: "84.17.47.146"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-26 纯净"
+  - name: "美国US-166 纯净"
     type: http
-    server: "51.15.185.53"
+    server: "54.190.171.30"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-28 危险"
+  - name: "荷兰NL-02 危险"
     type: http
-    server: "138.199.35.220"
+    server: "84.17.47.126"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-45 纯净"
+  - name: "美国US-22 危险"
     type: http
-    server: "79.137.85.144"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "爱尔兰IE-01 纯净"
-    type: http
-    server: "34.248.251.170"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-20 纯净"
-    type: http
-    server: "193.176.84.22"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-01 纯净"
-    type: http
-    server: "51.159.225.196"
-    port: 23856
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-30 危险"
-    type: http
-    server: "138.199.35.203"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-16 危险"
-    type: http
-    server: "138.199.35.217"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-171 纯净"
-    type: http
-    server: "47.149.9.211"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-05 危险"
-    type: http
-    server: "138.199.35.209"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-03 危险"
-    type: http
-    server: "138.199.35.218"
+    server: "138.199.35.214"
     port: 9002
     tls: true
     skip-cert-verify: true
@@ -427,20 +532,6 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "芬兰FI-11 纯净"
-    type: http
-    server: "204.168.146.56"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-07 中性"
-    type: http
-    server: "84.17.47.150"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
   - name: "德国DE-82 纯净"
     type: http
     server: "193.122.51.186"
@@ -448,38 +539,108 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-14 纯净"
+  - name: "HTTP-45 纯净"
     type: http
-    server: "193.176.84.18"
+    server: "137.175.22.44"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-46 纯净"
+    type: http
+    server: "93.63.43.131"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-155 纯净"
+    type: http
+    server: "43.153.104.3"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-156 纯净"
+    type: http
+    server: "147.224.43.246"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-165 纯净"
+    type: http
+    server: "161.153.32.63"
+    port: 30000
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-30 危险"
+    type: http
+    server: "138.199.35.203"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-160 纯净"
+  - name: "美国US-05 危险"
     type: http
-    server: "129.153.93.183"
+    server: "138.199.35.209"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-13 危险"
+    type: http
+    server: "138.199.35.211"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-18 纯净"
+    type: http
+    server: "51.158.243.91"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "英国GB-42 纯净"
+  - name: "荷兰NL-80 纯净"
     type: http
-    server: "3.10.161.152"
+    server: "45.91.211.14"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-235 中性"
+  - name: "美国US-11 危险"
     type: http
-    server: "159.203.165.195"
+    server: "138.199.35.205"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "爱尔兰IE-01 纯净"
+    type: http
+    server: "34.248.251.170"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "香港HK-06 中性"
+  - name: "荷兰NL-06 中性"
     type: http
-    server: "156.232.13.24"
-    port: 8088
+    server: "84.17.47.125"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-19 危险"
+    type: http
+    server: "138.199.35.197"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-110 纯净"
+    type: http
+    server: "5.22.212.106"
+    port: 443
     tls: true
     skip-cert-verify: true
     udp: false
@@ -490,31 +651,17 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "捷克CZ-03 纯净"
+  - name: "德国DE-66 危险"
     type: http
-    server: "80.211.213.46"
-    port: 3129
+    server: "194.15.211.132"
+    port: 10000
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "捷克CZ-04 纯净"
+  - name: "荷兰NL-01 纯净"
     type: http
-    server: "195.181.220.235"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "立陶宛LT-13 纯净"
-    type: http
-    server: "185.209.138.16"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-72 纯净"
-    type: http
-    server: "193.32.2.11"
-    port: 443
+    server: "51.159.225.196"
+    port: 23856
     tls: true
     skip-cert-verify: true
     udp: false
@@ -525,261 +672,44 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-83 纯净"
+  - name: "HTTP-47 纯净"
     type: http
-    server: "81.171.24.164"
+    server: "212.86.127.44"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-62 纯净"
+  - name: "美国US-20 危险"
     type: http
-    server: "45.91.209.243"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-139 纯净"
-    type: http
-    server: "34.132.37.9"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-126 纯净"
-    type: http
-    server: "89.117.94.201"
-    port: 80
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-02 危险"
-    type: http
-    server: "84.17.47.126"
+    server: "138.199.35.216"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-58 纯净"
+  - name: "美国US-04 危险"
     type: http
-    server: "51.15.24.45"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-57 纯净"
-    type: http
-    server: "45.91.210.78"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-81 纯净"
-    type: http
-    server: "45.128.27.169"
-    port: 1443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-109 纯净"
-    type: http
-    server: "132.145.147.233"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-10 危险"
-    type: http
-    server: "84.17.47.124"
+    server: "138.199.35.206"
     port: 9002
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-161 中性"
+  - name: "HTTP-48 纯净"
     type: http
-    server: "66.175.217.189"
-    port: 6666
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-113 纯净"
-    type: http
-    server: "54.144.96.169"
+    server: "137.175.22.72"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-121 纯净"
+  - name: "美国US-153 纯净"
     type: http
-    server: "172.191.23.249"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-07 纯净"
-    type: http
-    server: "193.176.84.26"
-    port: 9002
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-01 纯净"
-    type: http
-    server: "193.201.185.63"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-01 纯净"
-    type: http
-    server: "151.115.54.133"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-123 纯净"
-    type: http
-    server: "74.235.181.25"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-110 纯净"
-    type: http
-    server: "3.228.208.252"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "AL-03 纯净"
-    type: http
-    server: "91.92.250.33"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-117 纯净"
-    type: http
-    server: "52.146.66.15"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-116 纯净"
-    type: http
-    server: "132.145.152.188"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-142 纯净"
-    type: http
-    server: "35.184.225.44"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "卢森堡LU-01 纯净"
-    type: http
-    server: "188.42.46.2"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "德国DE-08 危险"
-    type: http
-    server: "77.221.136.60"
+    server: "129.146.187.26"
     port: 8443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "加拿大CA-13 纯净"
+  - name: "德国DE-81 纯净"
     type: http
-    server: "198.100.153.39"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "匈牙利HU-03 纯净"
-    type: http
-    server: "193.201.185.155"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "瑞典SE-25 纯净"
-    type: http
-    server: "74.241.130.174"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-146 纯净"
-    type: http
-    server: "192.154.227.9"
-    port: 3001
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "波兰PL-13 纯净"
-    type: http
-    server: "213.241.124.228"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-108 纯净"
-    type: http
-    server: "150.136.227.155"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "捷克CZ-02 纯净"
-    type: http
-    server: "46.229.114.132"
-    port: 40000
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-164 纯净"
-    type: http
-    server: "45.33.55.200"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-115 纯净"
-    type: http
-    server: "132.145.156.67"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "ME-01 纯净"
-    type: http
-    server: "94.102.226.59"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-82 纯净"
-    type: http
-    server: "185.103.17.227"
-    port: 443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-61 中性"
-    type: http
-    server: "188.226.195.20"
-    port: 8881
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "荷兰NL-65 纯净"
-    type: http
-    server: "5.2.73.112"
+    server: "130.61.177.252"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -791,79 +721,170 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "英国GB-56 纯净"
+  - name: "HTTP-49 纯净"
     type: http
-    server: "94.229.79.82"
+    server: "149.210.243.125"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "意大利IT-18 纯净"
+  - name: "HTTP-50 纯净"
     type: http
-    server: "2.228.224.4"
+    server: "3.224.225.34"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-83 纯净"
+  - name: "荷兰NL-09 中性"
     type: http
-    server: "82.98.66.111"
+    server: "84.17.47.149"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-160 纯净"
+    type: http
+    server: "129.153.93.183"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-141 中性"
+  - name: "HTTP-51 纯净"
     type: http
-    server: "107.152.33.202"
-    port: 8888
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "罗马尼亚RO-40 纯净"
-    type: http
-    server: "85.158.220.164"
+    server: "45.11.56.188"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-71 危险"
+  - name: "波兰PL-01 纯净"
     type: http
-    server: "46.229.243.211"
+    server: "151.115.54.133"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "CR-02 纯净"
+  - name: "HTTP-52 纯净"
     type: http
-    server: "190.113.112.147"
-    port: 4443
-    tls: true
-    skip-cert-verify: true
-    udp: false
-  - name: "美国US-155 纯净"
-    type: http
-    server: "43.153.104.3"
+    server: "38.28.193.84"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-73 纯净"
+  - name: "荷兰NL-03 中性"
     type: http
-    server: "45.91.210.78"
+    server: "84.17.47.148"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-10 危险"
+    type: http
+    server: "84.17.47.124"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-53 纯净"
+    type: http
+    server: "45.11.56.133"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-61 纯净"
+    type: http
+    server: "89.207.188.137"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-67 纯净"
+    type: http
+    server: "199.247.19.192"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-172 纯净"
+    type: http
+    server: "51.81.160.114"
+    port: 7443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-54 纯净"
+    type: http
+    server: "147.210.214.62"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-62 纯净"
+    type: http
+    server: "45.91.209.243"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-55 纯净"
+    type: http
+    server: "130.131.9.141"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-56 纯净"
+    type: http
+    server: "51.161.54.150"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-64 纯净"
+    type: http
+    server: "141.148.230.225"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-57 纯净"
+    type: http
+    server: "34.236.59.94"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-40 危险"
+    type: http
+    server: "144.91.80.51"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-58 纯净"
+    type: http
+    server: "192.154.227.13"
+    port: 3001
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-63 纯净"
+    type: http
+    server: "45.91.209.243"
     port: 1443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "德国DE-73 纯净"
+  - name: "法国FR-42 纯净"
     type: http
-    server: "217.13.162.5"
+    server: "51.38.179.176"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "法国FR-53 纯净"
+  - name: "美国US-135 纯净"
     type: http
-    server: "149.12.210.39"
+    server: "172.183.221.168"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -875,23 +896,156 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "罗马尼亚RO-37 纯净"
+  - name: "荷兰NL-07 中性"
     type: http
-    server: "77.81.71.62"
+    server: "84.17.47.150"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-70 纯净"
+    type: http
+    server: "51.159.225.197"
+    port: 19362
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-59 纯净"
+    type: http
+    server: "137.175.22.74"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-125 中性"
+  - name: "美国US-121 纯净"
     type: http
-    server: "167.172.17.233"
+    server: "172.191.23.249"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "荷兰NL-101 中性"
+  - name: "德国DE-52 纯净"
     type: http
-    server: "37.139.2.121"
+    server: "188.214.107.108"
+    port: 9443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "匈牙利HU-03 纯净"
+    type: http
+    server: "193.201.185.155"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "匈牙利HU-02 纯净"
+    type: http
+    server: "46.29.140.237"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-57 纯净"
+    type: http
+    server: "45.91.210.78"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-59 纯净"
+    type: http
+    server: "152.70.50.62"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-07 危险"
+    type: http
+    server: "138.199.35.215"
+    port: 9002
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-83 纯净"
+    type: http
+    server: "81.171.24.164"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-111 纯净"
+    type: http
+    server: "150.136.9.146"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-60 纯净"
+    type: http
+    server: "35.233.232.48"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-61 纯净"
+    type: http
+    server: "38.28.193.42"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "捷克CZ-02 纯净"
+    type: http
+    server: "46.229.114.132"
+    port: 40000
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-116 纯净"
+    type: http
+    server: "132.145.152.188"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-27 纯净"
+    type: http
+    server: "199.247.9.224"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-62 纯净"
+    type: http
+    server: "147.210.214.60"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-73 纯净"
+    type: http
+    server: "45.91.210.78"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-74 纯净"
+    type: http
+    server: "45.152.211.206"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-63 纯净"
+    type: http
+    server: "15.235.104.61"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-114 纯净"
+    type: http
+    server: "152.70.202.146"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -903,23 +1057,135 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "巴西BR-04 纯净"
+  - name: "HTTP-64 纯净"
     type: http
-    server: "54.207.141.34"
+    server: "192.154.227.10"
+    port: 3001
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-65 纯净"
+    type: http
+    server: "128.84.46.176"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "英国GB-58 危险"
+  - name: "加拿大CA-15 纯净"
     type: http
-    server: "203.25.108.72"
+    server: "3.97.6.83"
     port: 443
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "立陶宛LT-14 中性"
+  - name: "HTTP-66 纯净"
     type: http
-    server: "89.124.11.9"
+    server: "44.212.153.203"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-146 纯净"
+    type: http
+    server: "192.154.227.9"
+    port: 3001
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-16 危险"
+    type: http
+    server: "5.255.118.82"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "加拿大CA-16 中性"
+    type: http
+    server: "159.203.22.247"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "瑞典SE-25 纯净"
+    type: http
+    server: "74.241.130.174"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-67 纯净"
+    type: http
+    server: "192.154.227.11"
+    port: 3001
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-73 纯净"
+    type: http
+    server: "217.13.162.5"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-142 纯净"
+    type: http
+    server: "35.184.225.44"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-96 纯净"
+    type: http
+    server: "45.128.27.169"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "捷克CZ-04 纯净"
+    type: http
+    server: "195.181.220.235"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "阿尔巴尼亚AL-03 纯净"
+    type: http
+    server: "91.92.250.33"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-161 中性"
+    type: http
+    server: "66.175.217.189"
+    port: 6666
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-77 纯净"
+    type: http
+    server: "185.103.17.169"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-164 纯净"
+    type: http
+    server: "45.33.55.200"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-68 纯净"
+    type: http
+    server: "45.11.56.162"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-69 纯净"
+    type: http
+    server: "66.70.170.84"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -931,6 +1197,20 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
+  - name: "HTTP-70 纯净"
+    type: http
+    server: "152.71.251.13"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "匈牙利HU-01 纯净"
+    type: http
+    server: "193.201.185.63"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
   - name: "荷兰NL-60 纯净"
     type: http
     server: "45.128.27.137"
@@ -938,10 +1218,150 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-143 纯净"
+  - name: "荷兰NL-79 纯净"
     type: http
-    server: "34.148.25.49"
+    server: "45.136.230.174"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-233 纯净"
+    type: http
+    server: "162.251.237.199"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "荷兰NL-82 纯净"
+    type: http
+    server: "185.103.17.227"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-110 纯净"
+    type: http
+    server: "3.228.208.252"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "德国DE-83 纯净"
+    type: http
+    server: "82.98.66.111"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-71 纯净"
+    type: http
+    server: "142.0.139.121"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-144 纯净"
+    type: http
+    server: "74.208.250.147"
     port: 8443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "法国FR-53 纯净"
+    type: http
+    server: "149.12.210.39"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-72 纯净"
+    type: http
+    server: "142.0.133.178"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-73 纯净"
+    type: http
+    server: "74.103.66.15"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-74 纯净"
+    type: http
+    server: "142.0.139.113"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-50 纯净"
+    type: http
+    server: "45.154.87.153"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "哥斯达黎加CR-04 纯净"
+    type: http
+    server: "190.211.102.2"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-75 纯净"
+    type: http
+    server: "142.0.139.123"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-76 纯净"
+    type: http
+    server: "142.0.139.124"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "丹麦DK-02 纯净"
+    type: http
+    server: "87.238.253.66"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-56 纯净"
+    type: http
+    server: "94.229.79.82"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "葡萄牙PT-01 纯净"
+    type: http
+    server: "193.137.38.135"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "巴西BR-03 纯净"
+    type: http
+    server: "129.151.38.112"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-77 纯净"
+    type: http
+    server: "195.22.25.125"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-78 纯净"
+    type: http
+    server: "192.154.227.12"
+    port: 3001
     tls: true
     skip-cert-verify: true
     udp: false
@@ -952,9 +1372,86 @@ proxies:
     tls: true
     skip-cert-verify: true
     udp: false
-  - name: "美国US-127 中性"
+  - name: "荷兰NL-71 危险"
     type: http
-    server: "104.236.205.59"
+    server: "46.229.243.211"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-79 纯净"
+    type: http
+    server: "38.28.185.240"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-128 中性"
+    type: http
+    server: "104.236.195.215"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "英国GB-54 纯净"
+    type: http
+    server: "45.154.87.148"
+    port: 1443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-179 纯净"
+    type: http
+    server: "205.186.138.13"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-133 纯净"
+    type: http
+    server: "149.28.114.68"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "美国US-139 纯净"
+    type: http
+    server: "34.132.37.9"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "拉脱维亚LV-14 危险"
+    type: http
+    server: "88.135.143.159"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-80 纯净"
+    type: http
+    server: "18.102.167.172"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-81 纯净"
+    type: http
+    server: "137.175.22.85"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "西班牙ES-11 纯净"
+    type: http
+    server: "213.96.140.33"
+    port: 443
+    tls: true
+    skip-cert-verify: true
+    udp: false
+  - name: "HTTP-82 纯净"
+    type: http
+    server: "15.160.108.18"
     port: 443
     tls: true
     skip-cert-verify: true
@@ -1083,43 +1580,6 @@ proxies:
     sni: px.ads.linkedin.com
 
 proxy-groups:
-  - name: "AI美国"
-    type: url-test
-    proxies:
-      - "美国US-162 纯净"
-      - "美国US-166 纯净"
-      - "美国US-156 纯净"
-      - "美国US-152 中性"
-      - "美国US-165 纯净"
-      - "美国US-167 纯净"
-      - "美国US-171 纯净"
-      - "美国US-160 纯净"
-      - "美国US-235 中性"
-      - "美国US-139 纯净"
-      - "美国US-126 纯净"
-      - "美国US-109 纯净"
-      - "美国US-161 中性"
-      - "美国US-113 纯净"
-      - "美国US-121 纯净"
-      - "美国US-123 纯净"
-      - "美国US-110 纯净"
-      - "美国US-117 纯净"
-      - "美国US-116 纯净"
-      - "美国US-142 纯净"
-      - "美国US-146 纯净"
-      - "美国US-108 纯净"
-      - "美国US-164 纯净"
-      - "美国US-115 纯净"
-      - "美国US-141 中性"
-      - "美国US-155 纯净"
-      - "美国US-125 中性"
-      - "美国US-184 纯净"
-      - "美国US-143 纯净"
-      - "美国US-127 中性"
-    url: http://www.gstatic.com/generate_204
-    interval: 3600
-    lazy: true
-    tolerance: 100
   - name: "台湾"
     type: url-test
     proxies:
@@ -1143,11 +1603,4 @@ proxy-groups:
 
 rules:
   - DOMAIN-SUFFIX,webtoons.com,台湾
-  - DOMAIN-SUFFIX,chatgpt.com,AI美国
-  - DOMAIN-SUFFIX,openai.com,AI美国
-  - DOMAIN-SUFFIX,grok.com,AI美国
-  - DOMAIN-SUFFIX,x.ai,AI美国
-  - DOMAIN-SUFFIX,claude.ai,AI美国
-  - DOMAIN-SUFFIX,anthropic.com,AI美国
-  - DOMAIN-SUFFIX,perplexity.ai,AI美国
   - GEOIP,CN,DIRECT,no-resolve
