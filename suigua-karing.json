@@ -1,9 +1,4 @@
 {
- "log": {
-  "level": "info"
- },
- "dns": {},
- "inbounds": [],
  "outbounds": [
   {
    "type": "http",
@@ -2245,9 +2240,5 @@
     "insecure": true
    }
   }
- ],
- "route": {
-  "rules": [],
-  "final": "台湾TW001 4.27MB/s 纯净"
- }
+ ]
 }
