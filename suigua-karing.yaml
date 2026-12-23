@@ -208,6 +208,32 @@
    }
   },
   {
+   "type": "trojan",
+   "tag": "台湾TW021 测速未知 纯净",
+   "server": "tvhinet.lajichang.xyz",
+   "server_port": 2053,
+   "password": "847a3355-7d5e-4dc7-a7e4-a0c5ab9b8aa1",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "bing.com"
+   }
+  },
+  {
+   "type": "vless",
+   "tag": "台湾TW022 测速未知 纯净",
+   "server": "156.245.236.104",
+   "server_port": 59317,
+   "uuid": "adac6223-170c-4f1c-8f52-88e5b4020673",
+   "transport": {
+    "type": "ws",
+    "path": "/adac6223",
+    "headers": {
+     "Host": "156.245.236.104"
+    }
+   }
+  },
+  {
    "type": "http",
    "tag": "日本JP-66 纯净",
    "server": "64.83.34.31",
