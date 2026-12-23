@@ -171,19 +171,46 @@
    }
   },
   {
-   "type": "http",
-   "tag": "日本JP-66 纯净",
-   "server": "64.83.34.31",
-   "server_port": 8443,
+   "type": "anytls",
+   "tag": "台湾TW018 1.04MB/s 纯净",
+   "server": "rtifgjdr.df6h451rh.xin",
+   "server_port": 443,
+   "password": "2902c46c8493",
    "tls": {
     "enabled": true,
-    "insecure": true
+    "insecure": true,
+    "server_name": "rtifgjdr.df6h451rh.xin"
    }
   },
   {
    "type": "http",
-   "tag": "台湾TW-02 纯净",
-   "server": "107.167.191.95",
+   "tag": "台湾TW019 0.48MB/s 纯净",
+   "server": "twmoon1-cdn-route.couldflare-cdn.com",
+   "server_port": 1443,
+   "username": "mrwdfNTD8M79LCukCieldrqZWqs=",
+   "password": "exaxgqkKkd0TAMrCxeonWg==",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "twmoon1-cdn-route.couldflare-cdn.com"
+   }
+  },
+  {
+   "type": "anytls",
+   "tag": "台湾TW020 0.45MB/s 危险",
+   "server": "er8u54dh.df6h451rh.xin",
+   "server_port": 443,
+   "password": "2902c46c8493",
+   "tls": {
+    "enabled": true,
+    "insecure": true,
+    "server_name": "er8u54dh.df6h451rh.xin"
+   }
+  },
+  {
+   "type": "http",
+   "tag": "日本JP-66 纯净",
+   "server": "64.83.34.31",
    "server_port": 8443,
    "tls": {
     "enabled": true,
@@ -592,7 +619,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-35 危险",
+   "tag": "德国DE-35 危险",
    "server": "37.203.35.6",
    "server_port": 443,
    "tls": {
@@ -672,7 +699,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-39 纯净",
+   "tag": "美国US-39 纯净",
    "server": "13.65.27.74",
    "server_port": 443,
    "tls": {
@@ -1092,7 +1119,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-37 纯净",
+   "tag": "芬兰FI-37 纯净",
    "server": "213.214.134.50",
    "server_port": 443,
    "tls": {
@@ -1362,7 +1389,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-50 纯净",
+   "tag": "美国US-50 纯净",
    "server": "3.224.225.34",
    "server_port": 443,
    "tls": {
@@ -1392,7 +1419,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-41 纯净",
+   "tag": "荷兰NL-41 纯净",
    "server": "185.254.199.113",
    "server_port": 443,
    "tls": {
@@ -1462,7 +1489,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-68 纯净",
+   "tag": "荷兰NL-68 纯净",
    "server": "45.11.56.162",
    "server_port": 443,
    "tls": {
@@ -1662,7 +1689,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-67 纯净",
+   "tag": "美国US-67 纯净",
    "server": "192.154.227.11",
    "server_port": 3001,
    "tls": {
@@ -1932,7 +1959,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-80 纯净",
+   "tag": "意大利IT-80 纯净",
    "server": "18.102.167.172",
    "server_port": 443,
    "tls": {
@@ -1962,7 +1989,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-70 纯净",
+   "tag": "英国GB-70 纯净",
    "server": "152.71.251.13",
    "server_port": 443,
    "tls": {
@@ -2162,7 +2189,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-44 纯净",
+   "tag": "美国US-44 纯净",
    "server": "100.20.117.16",
    "server_port": 443,
    "tls": {
@@ -2252,7 +2279,7 @@
   },
   {
    "type": "http",
-   "tag": "HTTP-54 纯净",
+   "tag": "法国FR-54 纯净",
    "server": "147.210.214.62",
    "server_port": 443,
    "tls": {
